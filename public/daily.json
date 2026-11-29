@@ -1,87 +1,171 @@
 {
-  "date": "Saturday, November 28, 2026",
+  "date": "Sunday, November 29, 2026",
   "stories": [
     {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "category": "World",
-      "what": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "category": "World",
-      "what": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "GOP lawmaker who defied blue wave reveals roadmap to win back Gen Z",
+      "title": "Democrats' key agenda item could backfire on struggling Americans, expert warns",
       "category": "Politics",
-      "what": "Clay Fuller says the GOP lost its ability to reach young voters after Charlie Kirk's assassination, urging economic policies to restore the American dream.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/gop-lawmaker-who-defied-blue-wave-reveals-roadmap-win-back-gen-z",
+      "what": "As Josh Shapiro pushes a $15 minimum wage in Pennsylvania, the Employment Policies Institute warns hikes could mean job losses, fewer hours, higher prices.",
+      "why": "This could influence prices, jobs, markets, or the broader direction of the economy.",
+      "watch": "Watch for market reaction, policy responses, and whether the economic effects become more visible in coming weeks.",
+      "source": "https://www.foxnews.com/politics/democrats-key-agenda-item-could-backfire-struggling-americans-expert-warns",
       "sources": [
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/gop-lawmaker-who-defied-blue-wave-reveals-roadmap-win-back-gen-z"
+          "url": "https://www.foxnews.com/politics/democrats-key-agenda-item-could-backfire-struggling-americans-expert-warns"
         }
       ]
     },
     {
-      "title": "ICE agent faces six years in prison in case that could open 'floodgates' for prosecutions, lawyers warn",
+      "title": "Exhaustion lingers after 2026 midterms — but the 2028 White House race is already underway",
       "category": "Politics",
-      "what": "Immigration and Customs Enforcement agent Gregory Morgan faces two assault charges over a Minnesota highway encounter as his attorneys seek federal court.",
+      "what": "The 2028 White House race is underway in the early primary states, where GOP strategist Jim Merrill says contenders don't wait for January 2027 to run.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/exhaustion-lingers-after-2026-midterms-2028-white-house-race-already-underway",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/exhaustion-lingers-after-2026-midterms-2028-white-house-race-already-underway"
+        }
+      ]
+    },
+    {
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "category": "World",
+      "what": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Switzerland votes to ease strict arms export rules",
+      "category": "World",
+      "what": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "EPA releases latest test results after Iowa detonation, says no rise in lead levels in water",
+      "category": "U.S.",
+      "what": "The EPA says tests found no lead in Iowa drinking water after the Army detonated 5 tons of lead azide, though most of the 1,616 samples remain untested.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/us/epa-releases-latest-test-results-after-iowa-detonation-says-no-rise-lead-levels-water",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/epa-releases-latest-test-results-after-iowa-detonation-says-no-rise-lead-levels-water"
+        }
+      ]
+    },
+    {
+      "title": "Dem gov urges families to open Trump accounts: 'A very good idea'",
+      "category": "Politics",
+      "what": "Colorado Gov. Jared Polis says he set up Trump Accounts for his kids, urging parents to claim a free account regardless of how they feel about Trump.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/dem-gov-urges-families-open-trump-accounts-very-good-idea",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/dem-gov-urges-families-open-trump-accounts-very-good-idea"
+        }
+      ]
+    },
+    {
+      "title": "Did the Mafia kill JFK? Assassination theories dredge up tales of oil drums, basement hits and mob murders",
+      "category": "U.S.",
+      "what": "The film \"November 1963\" stars John Travolta as Johnny Roselli, whose Senate testimony allegedly preceded his grisly death in a steel drum near Miami.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/us/did-mafia-kill-jfk-assassination-theories-dredge-up-tales-oil-drums-basement-hits-mob-murders",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/did-mafia-kill-jfk-assassination-theories-dredge-up-tales-oil-drums-basement-hits-mob-murders"
+        }
+      ]
+    },
+    {
+      "title": "Family outraged after bride-to-be killed in suspected DUI crash by repeat offender: ‘It’s just so wrong’",
+      "category": "U.S.",
+      "what": "Police say Diego Arreola caused the Courtney Campbell Causeway crash that killed Leanna Blaize Albertson-Czerwinski, 27, of Tarpon Springs, Florida.",
       "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
       "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/politics/ice-agent-faces-six-years-prison-case-could-open-floodgates-prosecutions-lawyers-warn",
+      "source": "https://www.foxnews.com/us/family-outraged-bride-to-be-killed-suspected-dui-crash-repeat-offender-just-so-wrong",
       "sources": [
         {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/ice-agent-faces-six-years-prison-case-could-open-floodgates-prosecutions-lawyers-warn"
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/family-outraged-bride-to-be-killed-suspected-dui-crash-repeat-offender-just-so-wrong"
         }
       ]
     },
     {
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
       "category": "World",
-      "what": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+      "what": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
       "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
       "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Mamdani eyes 2028 kingmaker role as expert warns socialist movement could gain power even in defeat",
-      "category": "Politics",
-      "what": "Zohran Mamdani is reportedly meeting with labor leaders to build a socialist coalition capable of winning the White House in the 2028 election.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat",
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "category": "World",
+      "what": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "category": "World",
+      "what": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
+      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
+      "source": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+      "category": "U.S.",
+      "what": "The College Board says hackers using sophisticated AI tools breached its systems, exposing names and emails and disrupting CSS Profile aid service.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service"
         }
       ]
     },
@@ -96,90 +180,6 @@
         {
           "name": "Ars Technica",
           "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "category": "World",
-      "what": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "why": "This could influence prices, jobs, markets, or the broader direction of the economy.",
-      "watch": "Watch for market reaction, policy responses, and whether the economic effects become more visible in coming weeks.",
-      "source": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "'Flying saucers,' a 1,650 mph radar track and Skinwalker Ranch troops: 10 wild finds in unsealed UFO files",
-      "category": "U.S.",
-      "what": "Three unseen military UFO videos from the Middle East and a 1,650 mph radar track over the western United States headline 40 declassified Pentagon files.",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.foxnews.com/us/flying-saucers-1650-mph-radar-track-skinwalker-ranch-troops-10-wild-finds-unsealed-ufo-files",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/flying-saucers-1650-mph-radar-track-skinwalker-ranch-troops-10-wild-finds-unsealed-ufo-files"
-        }
-      ]
-    },
-    {
-      "title": "French man accused of flying to US to murder woman he went on one date with 3 years earlier",
-      "category": "U.S.",
-      "what": "Terry Kanmacher allegedly waited 45 minutes before allegedly stabbing Lauren Becker outside her Omaha daycare, then tried to flee the United States, police say.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/french-man-accused-flying-us-murder-woman-one-date-3-years-earlier",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/french-man-accused-flying-us-murder-woman-one-date-3-years-earlier"
-        }
-      ]
-    },
-    {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "category": "World",
-      "what": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Zeldin touts 'best-case scenario' after massive controlled detonation in Iowa",
-      "category": "U.S.",
-      "what": "EPA chief Lee Zeldin says air monitoring after an Iowa Army Ammunition Plant detonation found zero detectable airborne lead, calling it a best-case scenario.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/zeldin-touts-best-case-scenario-massive-controlled-detonation-iowa",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/zeldin-touts-best-case-scenario-massive-controlled-detonation-iowa"
-        }
-      ]
-    },
-    {
-      "title": "DHS accuses California of endangering ICE officers after bodycam shows police telling agents 'good luck'",
-      "category": "U.S.",
-      "what": "Viral bodycam footage shows a Long Beach officer telling ICE agents they are on their own as rioters blocked exits during an Oct. 17 arrest in California.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/dhs-accuses-california-endangering-ice-officers-bodycam-shows-police-telling-agents-good-luck",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/dhs-accuses-california-endangering-ice-officers-bodycam-shows-police-telling-agents-good-luck"
         }
       ]
     },
