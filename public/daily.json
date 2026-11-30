@@ -1,213 +1,213 @@
 {
-  "date": "Sunday, November 29, 2026",
+  "date": "Monday, November 30, 2026",
   "stories": [
     {
-      "title": "Democrats' key agenda item could backfire on struggling Americans, expert warns",
+      "title": "Trump allies clash over hemp crackdown that could yank THC gummies and drinks off shelves",
       "category": "Politics",
-      "what": "As Josh Shapiro pushes a $15 minimum wage in Pennsylvania, the Employment Policies Institute warns hikes could mean job losses, fewer hours, higher prices.",
-      "why": "This could influence prices, jobs, markets, or the broader direction of the economy.",
-      "watch": "Watch for market reaction, policy responses, and whether the economic effects become more visible in coming weeks.",
-      "source": "https://www.foxnews.com/politics/democrats-key-agenda-item-could-backfire-struggling-americans-expert-warns",
+      "what": "President Donald Trump faces a GOP split over hemp as Sen. Tim Sheehy warns Montana farmers and veterans using CBD for PTSD could lose access Dec. 11.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/trump-allies-clash-hemp-crackdown-yank-thc-gummies-drinks-shelves",
       "sources": [
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/democrats-key-agenda-item-could-backfire-struggling-americans-expert-warns"
+          "url": "https://www.foxnews.com/politics/trump-allies-clash-hemp-crackdown-yank-thc-gummies-drinks-shelves"
         }
       ]
     },
     {
-      "title": "Exhaustion lingers after 2026 midterms — but the 2028 White House race is already underway",
-      "category": "Politics",
-      "what": "The 2028 White House race is underway in the early primary states, where GOP strategist Jim Merrill says contenders don't wait for January 2027 to run.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/exhaustion-lingers-after-2026-midterms-2028-white-house-race-already-underway",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/exhaustion-lingers-after-2026-midterms-2028-white-house-race-already-underway"
-        }
-      ]
-    },
-    {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "category": "World",
-      "what": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "category": "World",
-      "what": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "EPA releases latest test results after Iowa detonation, says no rise in lead levels in water",
-      "category": "U.S.",
-      "what": "The EPA says tests found no lead in Iowa drinking water after the Army detonated 5 tons of lead azide, though most of the 1,616 samples remain untested.",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "category": "Tech",
+      "what": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/epa-releases-latest-test-results-after-iowa-detonation-says-no-rise-lead-levels-water",
+      "source": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
       "sources": [
         {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/epa-releases-latest-test-results-after-iowa-detonation-says-no-rise-lead-levels-water"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
         }
       ]
     },
     {
-      "title": "Dem gov urges families to open Trump accounts: 'A very good idea'",
+      "title": "Kim Jong Un to visit China, says state media",
+      "category": "World",
+      "what": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "category": "Tech",
+      "what": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+        }
+      ]
+    },
+    {
+      "title": "Reporter’s Notebook: Duffy’s $50B FAA plan faces Senate turbulence before Democrats take control",
       "category": "Politics",
-      "what": "Colorado Gov. Jared Polis says he set up Trump Accounts for his kids, urging parents to claim a free account regardless of how they feel about Trump.",
+      "what": "Transportation Secretary Sean Duffy seeks $50 billion for FAA modernization, but Senate Republicans lack the 51 votes needed to pass a reconciliation bill.",
       "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
       "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/dem-gov-urges-families-open-trump-accounts-very-good-idea",
+      "source": "https://www.foxnews.com/politics/reporters-notebook-duffys-50b-faa-plan-faces-senate-turbulence-democrats-take-control",
       "sources": [
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/dem-gov-urges-families-open-trump-accounts-very-good-idea"
+          "url": "https://www.foxnews.com/politics/reporters-notebook-duffys-50b-faa-plan-faces-senate-turbulence-democrats-take-control"
         }
       ]
     },
     {
-      "title": "Did the Mafia kill JFK? Assassination theories dredge up tales of oil drums, basement hits and mob murders",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families  ",
+      "category": "World",
+      "what": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Eighth rape report since September rattles students at California college",
       "category": "U.S.",
-      "what": "The film \"November 1963\" stars John Travolta as Johnny Roselli, whose Senate testimony allegedly preceded his grisly death in a steel drum near Miami.",
+      "what": "A new rape has been reported at a Southern California college dorm where Cal State San Marcos added 24-hour staffing after a series of assaults this fall.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/eighth-rape-report-september-rattles-students-california-college",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/eighth-rape-report-september-rattles-students-california-college"
+        }
+      ]
+    },
+    {
+      "title": "Apple launches its first (RED) products in three years",
+      "category": "Tech",
+      "what": "(RED) Apple products return for World AIDS day.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
+        }
+      ]
+    },
+    {
+      "title": "Spanish socialism's fall credited to Rubio's foreign aid cuts as Republicans hail rejection of far-left rule",
+      "category": "Politics",
+      "what": "House Republicans claim USAID money propped up Spain's socialist government before election defeat, citing funds for leftist programs in El Salvador.",
       "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
       "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/us/did-mafia-kill-jfk-assassination-theories-dredge-up-tales-oil-drums-basement-hits-mob-murders",
+      "source": "https://www.foxnews.com/politics/spanish-socialism-fall-credited-rubio-foreign-aid-cuts-republicans-hail-rejection-far-left-rule",
       "sources": [
         {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/did-mafia-kill-jfk-assassination-theories-dredge-up-tales-oil-drums-basement-hits-mob-murders"
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/spanish-socialism-fall-credited-rubio-foreign-aid-cuts-republicans-hail-rejection-far-left-rule"
         }
       ]
     },
     {
-      "title": "Family outraged after bride-to-be killed in suspected DUI crash by repeat offender: ‘It’s just so wrong’",
-      "category": "U.S.",
-      "what": "Police say Diego Arreola caused the Courtney Campbell Causeway crash that killed Leanna Blaize Albertson-Czerwinski, 27, of Tarpon Springs, Florida.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/us/family-outraged-bride-to-be-killed-suspected-dui-crash-repeat-offender-just-so-wrong",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/family-outraged-bride-to-be-killed-suspected-dui-crash-repeat-offender-just-so-wrong"
-        }
-      ]
-    },
-    {
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
       "category": "World",
-      "what": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "what": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
       "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
       "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "category": "World",
-      "what": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "category": "World",
-      "what": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
+      "title": "Authorities rule Detroit house fire that killed 7-year-old boy arson as hunt for his killer intensifies",
       "category": "U.S.",
-      "what": "The College Board says hackers using sophisticated AI tools breached its systems, exposing names and emails and disrupting CSS Profile aid service.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service",
+      "what": "Mikhi Williams' family offers $50,000 as Detroit police homicide detectives hunt whoever set the west side house fire that killed the 7-year-old.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/us/authorities-rule-detroit-house-fire-killed-7-year-old-boy-arson-hunt-killer-intensifies",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service"
+          "url": "https://www.foxnews.com/us/authorities-rule-detroit-house-fire-killed-7-year-old-boy-arson-hunt-killer-intensifies"
         }
       ]
     },
     {
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "category": "Tech",
-      "what": "Kindles are getting costlier faster than they're getting better.",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "category": "World",
+      "what": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
+      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
+      "source": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "The best Black Friday deals Ars could find",
-      "category": "Tech",
-      "what": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+      "title": "Ex-boyfriend confesses to killing missing Nevada woman just before his death, attorney says",
+      "category": "U.S.",
+      "what": "Allison Saul's body was found in Mohave County, Arizona, after Colton Hyman allegedly confessed to killing her and shot himself after a police standoff.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/ex-boyfriend-confesses-killing-missing-nevada-woman-before-his-death-attorney-says",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/ex-boyfriend-confesses-killing-missing-nevada-woman-before-his-death-attorney-says"
         }
       ]
     },
     {
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "category": "Tech",
-      "what": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
+      "title": "What Spain's election means for Europe",
+      "category": "World",
+      "what": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
       "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
       "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+      "source": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Illegal immigrant bites federal agent in New Jersey operation",
+      "category": "U.S.",
+      "what": "A Guatemalan national allegedly bit a federal officer's thigh during an immigration enforcement operation in New Jersey, according to ICE officials.",
+      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
+      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
+      "source": "https://www.foxnews.com/us/illegal-immigrant-bites-federal-agent-new-jersey-operation",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/illegal-immigrant-bites-federal-agent-new-jersey-operation"
         }
       ]
     }
