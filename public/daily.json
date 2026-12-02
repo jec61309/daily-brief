@@ -1,213 +1,213 @@
 {
-  "date": "Monday, November 30, 2026",
+  "date": "Wednesday, December 2, 2026",
   "stories": [
     {
-      "title": "Trump allies clash over hemp crackdown that could yank THC gummies and drinks off shelves",
-      "category": "Politics",
-      "what": "President Donald Trump faces a GOP split over hemp as Sen. Tim Sheehy warns Montana farmers and veterans using CBD for PTSD could lose access Dec. 11.",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "category": "World",
+      "what": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
       "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
       "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/trump-allies-clash-hemp-crackdown-yank-thc-gummies-drinks-shelves",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/trump-allies-clash-hemp-crackdown-yank-thc-gummies-drinks-shelves"
-        }
-      ]
-    },
-    {
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "category": "Tech",
-      "what": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
-        }
-      ]
-    },
-    {
-      "title": "Kim Jong Un to visit China, says state media",
-      "category": "World",
-      "what": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "category": "Tech",
-      "what": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
-        }
-      ]
-    },
-    {
-      "title": "Reporter’s Notebook: Duffy’s $50B FAA plan faces Senate turbulence before Democrats take control",
-      "category": "Politics",
-      "what": "Transportation Secretary Sean Duffy seeks $50 billion for FAA modernization, but Senate Republicans lack the 51 votes needed to pass a reconciliation bill.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/reporters-notebook-duffys-50b-faa-plan-faces-senate-turbulence-democrats-take-control",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/reporters-notebook-duffys-50b-faa-plan-faces-senate-turbulence-democrats-take-control"
-        }
-      ]
-    },
-    {
-      "title": "Estonia's border shutdown with Russia poses dilemma for families  ",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
       "category": "World",
-      "what": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Eighth rape report since September rattles students at California college",
-      "category": "U.S.",
-      "what": "A new rape has been reported at a Southern California college dorm where Cal State San Marcos added 24-hour staffing after a series of assaults this fall.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/eighth-rape-report-september-rattles-students-california-college",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/eighth-rape-report-september-rattles-students-california-college"
-        }
-      ]
-    },
-    {
-      "title": "Apple launches its first (RED) products in three years",
-      "category": "Tech",
-      "what": "(RED) Apple products return for World AIDS day.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
-        }
-      ]
-    },
-    {
-      "title": "Spanish socialism's fall credited to Rubio's foreign aid cuts as Republicans hail rejection of far-left rule",
-      "category": "Politics",
-      "what": "House Republicans claim USAID money propped up Spain's socialist government before election defeat, citing funds for leftist programs in El Salvador.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/spanish-socialism-fall-credited-rubio-foreign-aid-cuts-republicans-hail-rejection-far-left-rule",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/spanish-socialism-fall-credited-rubio-foreign-aid-cuts-republicans-hail-rejection-far-left-rule"
-        }
-      ]
-    },
-    {
-      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-      "category": "World",
-      "what": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "what": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
       "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
       "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Authorities rule Detroit house fire that killed 7-year-old boy arson as hunt for his killer intensifies",
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "category": "World",
+      "what": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Former cheerleader accused of putting newborn in hospital trash moves to drop murder charge",
       "category": "U.S.",
-      "what": "Mikhi Williams' family offers $50,000 as Detroit police homicide detectives hunt whoever set the west side house fire that killed the 7-year-old.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/us/authorities-rule-detroit-house-fire-killed-7-year-old-boy-arson-hunt-killer-intensifies",
+      "what": "Alexee Trevizo's attorneys claim New Mexico police built the murder case on confidential medical records and hospital video obtained without a warrant.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/us/former-cheerleader-accused-putting-newborn-hospital-trash-moves-drop-murder-charge",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/authorities-rule-detroit-house-fire-killed-7-year-old-boy-arson-hunt-killer-intensifies"
+          "url": "https://www.foxnews.com/us/former-cheerleader-accused-putting-newborn-hospital-trash-moves-drop-murder-charge"
         }
       ]
     },
     {
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "category": "World",
-      "what": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "title": "Ilhan Omar predicts Trump's 'low quality' renovation projects will 'demolish' themselves",
+      "category": "Politics",
+      "what": "Rep. Ilhan Omar said President Donald Trump's monuments are \"low quality\" and will \"demolish themselves,\" as Democrats criticize the projects as a waste of taxpayer money.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves"
         }
       ]
     },
     {
-      "title": "Ex-boyfriend confesses to killing missing Nevada woman just before his death, attorney says",
+      "title": "Three killed in Los Angeles after speeding Jeep plows into car stopped at a red light and overturns: police",
       "category": "U.S.",
-      "what": "Allison Saul's body was found in Mohave County, Arizona, after Colton Hyman allegedly confessed to killing her and shot himself after a police standoff.",
+      "what": "LAPD says the speeding Jeep Cherokee driver caused the fatal Canoga Park crash that killed three, and criminal charges are unlikely since the driver died.",
       "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
       "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/ex-boyfriend-confesses-killing-missing-nevada-woman-before-his-death-attorney-says",
+      "source": "https://www.foxnews.com/us/three-killed-los-angeles-speeding-jeep-plows-car-stopped-red-light-overturns-police",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/ex-boyfriend-confesses-killing-missing-nevada-woman-before-his-death-attorney-says"
+          "url": "https://www.foxnews.com/us/three-killed-los-angeles-speeding-jeep-plows-car-stopped-red-light-overturns-police"
         }
       ]
     },
     {
-      "title": "What Spain's election means for Europe",
-      "category": "World",
-      "what": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
+      "category": "Politics",
+      "what": "President Donald Trump claims a major bipartisan win as the energy bill heads to his desk, promising lower electric bills and faster permits.",
       "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
       "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill"
+        }
+      ]
+    },
+    {
+      "title": "Rep. Ayanna Pressley hospitalized after suffering 'debilitating head pain' at Capitol",
+      "category": "Politics",
+      "what": "Rep. Ayanna Pressley's office confirmed to Fox News Digital she was taken to a hospital after experiencing severe head pain during evening votes at the Capitol Tuesday.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/rep-ayanna-pressley-hospitalized-suffering-debilitating-head-pain-capitol",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/rep-ayanna-pressley-hospitalized-suffering-debilitating-head-pain-capitol"
+        }
+      ]
+    },
+    {
+      "title": "California officials vote to strip John Wayne's name from airport",
+      "category": "World",
+      "what": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Illegal immigrant bites federal agent in New Jersey operation",
+      "title": "Tennessee agrees to move killer Christa Pike out of isolation after survived execution",
       "category": "U.S.",
-      "what": "A Guatemalan national allegedly bit a federal officer's thigh during an immigration enforcement operation in New Jersey, according to ICE officials.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/us/illegal-immigrant-bites-federal-agent-new-jersey-operation",
+      "what": "Tennessee death row killer Christa Pike will leave a prison infirmary for housing with inmate contact, two months after surviving a botched lethal injection.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/tennessee-agrees-move-killer-christa-pike-out-isolation-after-survived-execution",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/illegal-immigrant-bites-federal-agent-new-jersey-operation"
+          "url": "https://www.foxnews.com/us/tennessee-agrees-move-killer-christa-pike-out-isolation-after-survived-execution"
+        }
+      ]
+    },
+    {
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "category": "World",
+      "what": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Barefoot Maryland woman lands in handcuffs after viral ‘rancid turkey’ tirade at linemen",
+      "category": "U.S.",
+      "what": "Anne Arundel County police say the woman dubbed \"Barefoot Becky\" threw a lunch box and resisted arrest as linemen worked to restore storm-damaged power.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/barefoot-maryland-woman-lands-handcuffs-viral-rancid-turkey-tirade-linemen",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/barefoot-maryland-woman-lands-handcuffs-viral-rancid-turkey-tirade-linemen"
+        }
+      ]
+    },
+    {
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "category": "Tech",
+      "what": "The FAA head flagged a tech issue without committing to a better process.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
+        }
+      ]
+    },
+    {
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "category": "Tech",
+      "what": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/"
+        }
+      ]
+    },
+    {
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "category": "Tech",
+      "what": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/"
         }
       ]
     }
