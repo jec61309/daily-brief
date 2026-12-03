@@ -1,213 +1,221 @@
 {
-  "date": "Wednesday, December 2, 2026",
+  "date": "Thursday, December 3, 2026",
   "stories": [
     {
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
       "category": "World",
-      "what": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "what": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
+      "category": "Politics",
+      "what": "Nvidia CEO Jensen Huang faces a Senate Banking Committee hearing as Sen. Elizabeth Warren says he has \"a whole lot of explaining to do\" over China ties.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/sex-spies-ai-supremacy-senate-grill-nvidia-jensen-huang-first-public-testimony",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/sex-spies-ai-supremacy-senate-grill-nvidia-jensen-huang-first-public-testimony"
+        }
+      ]
+    },
+    {
+      "title": "WATCH: California Chick-fil-A drive-thru traffic jam takes a wild turn when police look inside the car",
+      "category": "U.S.",
+      "what": "Upland police bodycam video shows officers finding two baby foxes, a snake and a tortoise inside a car at a California Chick-fil-A drive-thru.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/watch-california-chick-fil-a-drive-thru-traffic-jam-takes-wild-turn-when-police-look-inside-car",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/watch-california-chick-fil-a-drive-thru-traffic-jam-takes-wild-turn-when-police-look-inside-car"
+        }
+      ]
+    },
+    {
+      "title": "MICHAEL RUIZ: Chef's Thanksgiving Eve beating exposes grim undercurrent in blue city's crime stats",
+      "category": "U.S.",
+      "what": "Juvenile felony arrests in New York now top half of youth incidents, per state comptroller, as a key repeat offender stat vanished from City Hall reports.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/michael-ruiz-chefs-thanksgiving-eve-beating-exposes-grim-undercurrent-blue-citys-crime-stats",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/michael-ruiz-chefs-thanksgiving-eve-beating-exposes-grim-undercurrent-blue-citys-crime-stats"
+        }
+      ]
+    },
+    {
+      "title": "Trump’s sweeping energy victory could save American families hundreds a year, but experts flag major caveat",
+      "category": "Politics",
+      "what": "The White House claims BAAJA permitting reform will unlock up to $1.5 trillion in new investment, but the administration stayed silent on key questions.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/trumps-sweeping-energy-victory-could-save-american-families-hundreds-year-experts-flag-major-caveat",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/trumps-sweeping-energy-victory-could-save-american-families-hundreds-year-experts-flag-major-caveat"
+        }
+      ]
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
       "category": "World",
-      "what": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "what": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns"
+        }
+      ]
+    },
+    {
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "category": "World",
+      "what": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
       "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
       "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "China tested a new space-based weapon, Pentagon says",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
       "category": "World",
-      "what": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "what": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Former cheerleader accused of putting newborn in hospital trash moves to drop murder charge",
-      "category": "U.S.",
-      "what": "Alexee Trevizo's attorneys claim New Mexico police built the murder case on confidential medical records and hospital video obtained without a warrant.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/former-cheerleader-accused-putting-newborn-hospital-trash-moves-drop-murder-charge",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/former-cheerleader-accused-putting-newborn-hospital-trash-moves-drop-murder-charge"
-        }
-      ]
-    },
-    {
-      "title": "Ilhan Omar predicts Trump's 'low quality' renovation projects will 'demolish' themselves",
-      "category": "Politics",
-      "what": "Rep. Ilhan Omar said President Donald Trump's monuments are \"low quality\" and will \"demolish themselves,\" as Democrats criticize the projects as a waste of taxpayer money.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/ilhan-omar-predicts-trumps-low-quality-renovation-projects-demolish-themselves"
-        }
-      ]
-    },
-    {
-      "title": "Three killed in Los Angeles after speeding Jeep plows into car stopped at a red light and overturns: police",
-      "category": "U.S.",
-      "what": "LAPD says the speeding Jeep Cherokee driver caused the fatal Canoga Park crash that killed three, and criminal charges are unlikely since the driver died.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/three-killed-los-angeles-speeding-jeep-plows-car-stopped-red-light-overturns-police",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/three-killed-los-angeles-speeding-jeep-plows-car-stopped-red-light-overturns-police"
-        }
-      ]
-    },
-    {
-      "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
-      "category": "Politics",
-      "what": "President Donald Trump claims a major bipartisan win as the energy bill heads to his desk, promising lower electric bills and faster permits.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill"
-        }
-      ]
-    },
-    {
-      "title": "Rep. Ayanna Pressley hospitalized after suffering 'debilitating head pain' at Capitol",
-      "category": "Politics",
-      "what": "Rep. Ayanna Pressley's office confirmed to Fox News Digital she was taken to a hospital after experiencing severe head pain during evening votes at the Capitol Tuesday.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/rep-ayanna-pressley-hospitalized-suffering-debilitating-head-pain-capitol",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/rep-ayanna-pressley-hospitalized-suffering-debilitating-head-pain-capitol"
-        }
-      ]
-    },
-    {
-      "title": "California officials vote to strip John Wayne's name from airport",
-      "category": "World",
-      "what": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Tennessee agrees to move killer Christa Pike out of isolation after survived execution",
-      "category": "U.S.",
-      "what": "Tennessee death row killer Christa Pike will leave a prison infirmary for housing with inmate contact, two months after surviving a botched lethal injection.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/tennessee-agrees-move-killer-christa-pike-out-isolation-after-survived-execution",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/tennessee-agrees-move-killer-christa-pike-out-isolation-after-survived-execution"
-        }
-      ]
-    },
-    {
-      "title": "India wants a bigger parliament – but who wins, who loses?",
-      "category": "World",
-      "what": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Barefoot Maryland woman lands in handcuffs after viral ‘rancid turkey’ tirade at linemen",
-      "category": "U.S.",
-      "what": "Anne Arundel County police say the woman dubbed \"Barefoot Becky\" threw a lunch box and resisted arrest as linemen worked to restore storm-damaged power.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/barefoot-maryland-woman-lands-handcuffs-viral-rancid-turkey-tirade-linemen",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/barefoot-maryland-woman-lands-handcuffs-viral-rancid-turkey-tirade-linemen"
-        }
-      ]
-    },
-    {
-      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "title": "Amazon just broke its own record for the largest launch contract in history",
       "category": "Tech",
-      "what": "The FAA head flagged a tech issue without committing to a better process.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/"
-        }
-      ]
-    },
-    {
-      "title": "German company sets its sights on super heavy rocket after historic launch",
-      "category": "Tech",
-      "what": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/"
-        }
-      ]
-    },
-    {
-      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-      "category": "Tech",
-      "what": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "what": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
       "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
       "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "source": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/"
+          "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
+        }
+      ]
+    },
+    {
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "category": "World",
+      "what": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/jensen-huang-apologize-affair-deny-giving-secrets-alleged-chinese-spy-senate-testimony"
+        }
+      ]
+    },
+    {
+      "title": "Decorated NYPD detective killed heading home from work, truck driver charged",
+      "category": "U.S.",
+      "what": "Suffolk County police arrested a suspected drug-impaired driver after a Long Island crash killed NYPD detective Jason Schreckenstein on Route 109.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/us/decorated-nypd-detective-killed-heading-home-work-truck-driver-charged",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/decorated-nypd-detective-killed-heading-home-work-truck-driver-charged"
+        }
+      ]
+    },
+    {
+      "title": "Trump-Putin diesel deal on the brink as last tanker carrying 300,000 barrels retreats from US",
+      "category": "U.S.",
+      "what": "New Jersey Gov. Mikie Sherrill credits her penalty warnings after the last tanker carrying Russian diesel under the Trump-Putin deal was turned away.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/us/trump-putin-diesel-deal-brink-tanker-carrying-300k-barrels-turns-us",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/trump-putin-diesel-deal-brink-tanker-carrying-300k-barrels-turns-us"
+        }
+      ]
+    },
+    {
+      "title": "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts",
+      "category": "Politics",
+      "what": "Flock Safety is slashing 28% of its workforce while doubling down on drones, its fastest-growing product line, even as some cities move to sever ties.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/politics/flock-safety-slashes-28-percent-workforce-backlash-surveillance-cameras-mounts",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/flock-safety-slashes-28-percent-workforce-backlash-surveillance-cameras-mounts"
+        }
+      ]
+    },
+    {
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "category": "Tech",
+      "what": "The test unfolded several hundred miles above Earth in late October.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+        }
+      ]
+    },
+    {
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "category": "Tech",
+      "what": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/"
         }
       ]
     }
