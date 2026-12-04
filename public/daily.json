@@ -1,221 +1,217 @@
 {
-  "date": "Thursday, December 3, 2026",
+  "date": "Friday, December 4, 2026",
   "stories": [
     {
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "category": "World",
-      "what": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "what": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
-      "category": "Politics",
-      "what": "Nvidia CEO Jensen Huang faces a Senate Banking Committee hearing as Sen. Elizabeth Warren says he has \"a whole lot of explaining to do\" over China ties.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/sex-spies-ai-supremacy-senate-grill-nvidia-jensen-huang-first-public-testimony",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/sex-spies-ai-supremacy-senate-grill-nvidia-jensen-huang-first-public-testimony"
-        }
-      ]
-    },
-    {
-      "title": "WATCH: California Chick-fil-A drive-thru traffic jam takes a wild turn when police look inside the car",
-      "category": "U.S.",
-      "what": "Upland police bodycam video shows officers finding two baby foxes, a snake and a tortoise inside a car at a California Chick-fil-A drive-thru.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/watch-california-chick-fil-a-drive-thru-traffic-jam-takes-wild-turn-when-police-look-inside-car",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/watch-california-chick-fil-a-drive-thru-traffic-jam-takes-wild-turn-when-police-look-inside-car"
-        }
-      ]
-    },
-    {
-      "title": "MICHAEL RUIZ: Chef's Thanksgiving Eve beating exposes grim undercurrent in blue city's crime stats",
-      "category": "U.S.",
-      "what": "Juvenile felony arrests in New York now top half of youth incidents, per state comptroller, as a key repeat offender stat vanished from City Hall reports.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/michael-ruiz-chefs-thanksgiving-eve-beating-exposes-grim-undercurrent-blue-citys-crime-stats",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/michael-ruiz-chefs-thanksgiving-eve-beating-exposes-grim-undercurrent-blue-citys-crime-stats"
-        }
-      ]
-    },
-    {
-      "title": "Trump’s sweeping energy victory could save American families hundreds a year, but experts flag major caveat",
-      "category": "Politics",
-      "what": "The White House claims BAAJA permitting reform will unlock up to $1.5 trillion in new investment, but the administration stayed silent on key questions.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/trumps-sweeping-energy-victory-could-save-american-families-hundreds-year-experts-flag-major-caveat",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/trumps-sweeping-energy-victory-could-save-american-families-hundreds-year-experts-flag-major-caveat"
-        }
-      ]
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "category": "World",
-      "what": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns"
+          "url": "https://www.foxnews.com/politics/trump-gets-dig-reporter-defending-jensen-huang"
         }
       ]
     },
     {
-      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "category": "World",
-      "what": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "category": "World",
-      "what": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Amazon just broke its own record for the largest launch contract in history",
-      "category": "Tech",
-      "what": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/"
-        }
-      ]
-    },
-    {
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "category": "World",
-      "what": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/jensen-huang-apologize-affair-deny-giving-secrets-alleged-chinese-spy-senate-testimony"
-        }
-      ]
-    },
-    {
-      "title": "Decorated NYPD detective killed heading home from work, truck driver charged",
-      "category": "U.S.",
-      "what": "Suffolk County police arrested a suspected drug-impaired driver after a Long Island crash killed NYPD detective Jason Schreckenstein on Route 109.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/decorated-nypd-detective-killed-heading-home-work-truck-driver-charged",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/decorated-nypd-detective-killed-heading-home-work-truck-driver-charged"
-        }
-      ]
-    },
-    {
-      "title": "Trump-Putin diesel deal on the brink as last tanker carrying 300,000 barrels retreats from US",
-      "category": "U.S.",
-      "what": "New Jersey Gov. Mikie Sherrill credits her penalty warnings after the last tanker carrying Russian diesel under the Trump-Putin deal was turned away.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/us/trump-putin-diesel-deal-brink-tanker-carrying-300k-barrels-turns-us",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/trump-putin-diesel-deal-brink-tanker-carrying-300k-barrels-turns-us"
-        }
-      ]
-    },
-    {
-      "title": "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts",
-      "category": "Politics",
-      "what": "Flock Safety is slashing 28% of its workforce while doubling down on drones, its fastest-growing product line, even as some cities move to sever ties.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/politics/flock-safety-slashes-28-percent-workforce-backlash-surveillance-cameras-mounts",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/flock-safety-slashes-28-percent-workforce-backlash-surveillance-cameras-mounts"
-        }
-      ]
-    },
-    {
-      "title": "Here's what we know about China's recent test of a space weapon",
-      "category": "Tech",
-      "what": "The test unfolded several hundred miles above Earth in late October.",
+      "what": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
       "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
       "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "source": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-      "category": "Tech",
-      "what": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "title": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
+      "category": "Politics",
+      "what": "Iranian President Masoud Pezeshkian says Iran is ready for dialogue with the United States as a U.S. naval blockade, sanctions and Gulf strikes continue.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting"
+        }
+      ]
+    },
+    {
+      "title": "GOP rep calls DC leaders 'cowards' as he urges Trump DOJ to crack down on gangs flaunting crimes online",
+      "category": "Politics",
+      "what": "Rep. Pat Fallon urges federal prosecutors to target four D.C. gangs he says post crimes on social media, citing the Youth Rehabilitation Act as a barrier.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/gop-rep-calls-dc-leaders-cowards-urges-trump-doj-crack-down-gangs-flaunting-crimes-online",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/gop-rep-calls-dc-leaders-cowards-urges-trump-doj-crack-down-gangs-flaunting-crimes-online"
+        }
+      ]
+    },
+    {
+      "title": "MICHAEL RUIZ: Video of Thanksgiving Eve attack fuels calls for hate crime probe as chef lies in coma",
+      "category": "U.S.",
+      "what": "Cellphone video of the Brooklyn D train beating that left chef Jie Cai \"Jacky\" Liang on life support is fueling calls for a hate crime investigation.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "source": "https://www.foxnews.com/us/michael-ruiz-video-thanksgiving-eve-attack-fuels-calls-hate-crime-probe-chef-lies-coma",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/michael-ruiz-video-thanksgiving-eve-attack-fuels-calls-hate-crime-probe-chef-lies-coma"
+        }
+      ]
+    },
+    {
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "category": "Tech",
+      "what": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/"
+          "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+        }
+      ]
+    },
+    {
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "category": "World",
+      "what": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Research roundup: 6 cool science stories we almost missed",
+      "category": "Tech",
+      "what": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/"
+        }
+      ]
+    },
+    {
+      "title": "Four officers injured in Texas shooting in suburbs north of Houston",
+      "category": "U.S.",
+      "what": "Four law enforcement officers were injured during a Friday shooting in the Artavia community of Conroe, Texas, just north of Houston.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/four-officers-injured-texas-shooting-suburbs-north-houston"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "category": "World",
+      "what": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "why": "This could influence prices, jobs, markets, or the broader direction of the economy.",
+      "watch": "Watch for market reaction, policy responses, and whether the economic effects become more visible in coming weeks.",
+      "source": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "UConn retreats on race-focused dorms under federal deal with major strings attached",
+      "category": "Politics",
+      "what": "The University of Connecticut will overhaul housing programs under three years of HUD monitoring after a civil rights complaint alleged racial steering.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/politics/uconn-retreats-race-focused-dorms-federal-deal-major-strings-attached",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/uconn-retreats-race-focused-dorms-federal-deal-major-strings-attached"
+        }
+      ]
+    },
+    {
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "category": "World",
+      "what": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "category": "Tech",
+      "what": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/"
+        }
+      ]
+    },
+    {
+      "title": "Small town clashes over ordinance lowering American flags to honor families killed by illegal immigrants",
+      "category": "U.S.",
+      "what": "Peapack and Gladstone, New Jersey, approved a 3-2 vote to lower American flags to half-staff for Angel Families before the mayor moved to veto it.",
+      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
+      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
+      "source": "https://www.foxnews.com/us/small-town-clashes-ordinance-lowering-american-flags-honor-families-killed-illegal-immigrants",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/small-town-clashes-ordinance-lowering-american-flags-honor-families-killed-illegal-immigrants"
+        }
+      ]
+    },
+    {
+      "title": "WATCH: Out-of-control semi-truck barrels into oncoming traffic, sparking police gunfire in cartel-linked chase",
+      "category": "U.S.",
+      "what": "Dashcam footage captures the Oklahoma Highway Patrol firing at an out-of-control semi truck during a wild Oklahoma City police chase that ended in a crash.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/out-of-control-semi-truck-barrels-oncoming-traffic-sparking-police-gunfire-cartel-linked-chase",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/out-of-control-semi-truck-barrels-oncoming-traffic-sparking-police-gunfire-cartel-linked-chase"
         }
       ]
     }
