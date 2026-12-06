@@ -1,5 +1,5 @@
 {
-  "date": "Saturday, December 5, 2026",
+  "date": "Sunday, December 6, 2026",
   "stories": [
     {
       "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
@@ -16,198 +16,202 @@
       ]
     },
     {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "title": "Schumer’s retirement opens the door to a high-profile New York Senate race",
+      "category": "Politics",
+      "what": "Alexandria Ocasio-Cortez praised Chuck Schumer after his retirement news but stopped short of saying whether she will run for his New York Senate seat.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race"
+        }
+      ]
+    },
+    {
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "category": "World",
-      "what": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "what": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress"
+        }
+      ]
+    },
+    {
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "category": "Tech",
+      "what": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+        }
+      ]
+    },
+    {
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "category": "World",
+      "what": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
       "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
       "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Inside the mass shooter ‘fan clubs’ radicalizing teens in plain sight, turning kids into copycat killers",
-      "category": "U.S.",
-      "what": "From suicide tribute edits to shooter AI chatbots, a leaderless online network is gamifying mass murder and turning isolated teens into copycat killers.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/inside-mass-shooter-fan-clubs-radicalizing-teens-plain-sight-turning-kids-copycat-killers",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "category": "World",
+      "what": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/inside-mass-shooter-fan-clubs-radicalizing-teens-plain-sight-turning-kids-copycat-killers"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Mayor Zohran Mamdani visits Jacky Liang's family after chef dies from subway attack injuries",
-      "category": "U.S.",
-      "what": "New York City Mayor Zohran Mamdani visited the family of chef Jie Cai \"Jacky\" Liang after he died following a brutal Brooklyn subway platform attack.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "category": "World",
+      "what": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Grassley warns new Trump DOJ policy could hamper fraud fight, cites bankrupt $1B Obama-era solar plant",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "category": "World",
+      "what": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "NYC councilwoman blasts ‘carefully choreographed’ Democratic response to chef’s killing",
       "category": "Politics",
-      "what": "Chuck Grassley warns a new Trump Justice Department policy could dismiss whistleblower lawsuits like the $275 million Crescent Dunes solar plant case.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/politics/grassley-warns-new-trump-doj-policy-could-hamper-fraud-fight-cites-bankrupt-1b-obama-era-solar-plant",
+      "what": "Vickie Paladino accused Mayor Zohran Mamdani of using anti-hate calls to deflect scrutiny of criminal justice policies after chef Jacky Jie Cai Liang died.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/politics/nyc-councilwoman-blasts-carefully-choreographed-democratic-response-chefs-killing",
       "sources": [
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/grassley-warns-new-trump-doj-policy-could-hamper-fraud-fight-cites-bankrupt-1b-obama-era-solar-plant"
+          "url": "https://www.foxnews.com/politics/nyc-councilwoman-blasts-carefully-choreographed-democratic-response-chefs-killing"
         }
       ]
     },
     {
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "category": "World",
-      "what": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "title": "US Air Force investigating whether F16 pilot was shot down by friendly fire over Strait of Hormuz",
+      "category": "U.S.",
+      "what": "The U.S. Air Force is investigating whether an F16 pilot was downed by friendly fire near the Strait of Hormuz while intercepting Iranian drones.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "category": "World",
-      "what": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Suspected drunken driver in elf outfit hops curb leaving Christmas stroll before giving police unusual excuse",
-      "category": "U.S.",
-      "what": "Maureen Wiggin allegedly led Barnstable police on a slow-speed, curb-hopping OUI chase from a Cape Cod Christmas stroll while wearing a full elf costume.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/suspected-drunken-driver-elf-outfit-hops-curb-leaving-christmas-stroll-giving-police-unusual-excuse",
+      "source": "https://www.foxnews.com/us/us-air-force-investigating-f16-pilot-shot-down-friendly-fire-strait-hormuz",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/suspected-drunken-driver-elf-outfit-hops-curb-leaving-christmas-stroll-giving-police-unusual-excuse"
+          "url": "https://www.foxnews.com/us/us-air-force-investigating-f16-pilot-shot-down-friendly-fire-strait-hormuz"
         }
       ]
     },
     {
-      "title": "EXCLUSIVE: Gucci heiress expands Melania Trump partnership after back-to-back handbag sellouts",
-      "category": "Politics",
-      "what": "AGCF heiress Alexandra Gucci Zarini expands her Melania Trump partnership into a full Unity collection after both limited handbags sold out in a week.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/exclusive-gucci-heiress-expands-melania-trump-partnership-back-to-back-handbag-sellouts",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/exclusive-gucci-heiress-expands-melania-trump-partnership-back-to-back-handbag-sellouts"
-        }
-      ]
-    },
-    {
-      "title": "California woman on parole for killing boyfriend arrested after alleged Victoria’s Secret Black Friday attack",
+      "title": "Murdered Florida teen ID'd decades after mom's desperate plea – now police hunt for 2 men who may have answers",
       "category": "U.S.",
-      "what": "Kristina Nikole Pongracz pleaded not guilty to charges after an alleged Black Friday confrontation at a Victoria's Secret store in San Mateo, California.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/california-woman-parole-killing-boyfriend-arrested-victorias-secret-black-friday-attack",
+      "what": "DNA testing identified Dawn Celeste Steele's remains 44 years after she vanished from Broward County, answering part of her mother's plea to the FBI.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/us/murdered-florida-teen-identified-decades-after-moms-desperate-plea-police-hunt-2-men-may-have-answers",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/california-woman-parole-killing-boyfriend-arrested-victorias-secret-black-friday-attack"
+          "url": "https://www.foxnews.com/us/murdered-florida-teen-identified-decades-after-moms-desperate-plea-police-hunt-2-men-may-have-answers"
         }
       ]
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "category": "World",
-      "what": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "category": "Tech",
-      "what": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
-        }
-      ]
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "category": "World",
-      "what": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "title": "Off-duty police officer charged with DWI after boozy holiday party ends in crash with victim in coma",
+      "category": "U.S.",
+      "what": "Off-duty NYPD Officer Kerry Virgilio allegedly drove drunk from a holiday party in New York City, leaving a pedestrian in a medically induced coma with brain bleed.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.foxnews.com/us/off-duty-police-officer-charged-dwi-boozy-holiday-party-ends-crash-victim-coma",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/off-duty-police-officer-charged-dwi-boozy-holiday-party-ends-crash-victim-coma"
         }
       ]
     },
     {
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "category": "Tech",
-      "what": "Large companies must offer a real person within 15 minutes or schedule a call.",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "title": "Ex-police chief revealed as Missouri man who died of rare reaction after eating cheesesteak",
+      "category": "U.S.",
+      "what": "New Florence Police Chief Tyler Beasley died after eating a Philly cheesesteak and suffering a fatal reaction the Chief Mason Griffith Foundation links to a tick bite.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/ex-police-chief-revealed-missouri-man-died-rare-reaction-eating-cheesesteak",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/ex-police-chief-revealed-missouri-man-died-rare-reaction-eating-cheesesteak"
         }
       ]
     },
     {
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
       "category": "Tech",
-      "what": "LA used 100+ people and 2 helicopters in search for man.",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "what": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+          "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+        }
+      ]
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "category": "Tech",
+      "what": "\"China appears to have done something the United States has not done.\"",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
         }
       ]
     }
