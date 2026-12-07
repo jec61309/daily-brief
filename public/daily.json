@@ -1,217 +1,217 @@
 {
-  "date": "Sunday, December 6, 2026",
+  "date": "Monday, December 7, 2026",
   "stories": [
     {
-      "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
-      "category": "Politics",
-      "what": "Kroger is cutting 3,000 U.S. corporate roles while hiring in Bangalore, as Sen. Eric Schmitt blasts it and economists blame Washington's cost policies.",
-      "why": "This could influence prices, jobs, markets, or the broader direction of the economy.",
-      "watch": "Watch for market reaction, policy responses, and whether the economic effects become more visible in coming weeks.",
-      "source": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas"
-        }
-      ]
-    },
-    {
-      "title": "Schumer’s retirement opens the door to a high-profile New York Senate race",
-      "category": "Politics",
-      "what": "Alexandria Ocasio-Cortez praised Chuck Schumer after his retirement news but stopped short of saying whether she will run for his New York Senate seat.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race"
-        }
-      ]
-    },
-    {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "category": "World",
-      "what": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress"
-        }
-      ]
-    },
-    {
-      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-      "category": "Tech",
-      "what": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "title": "State Department global vendor payment system remains down two weeks after cyber breach",
+      "category": "U.S.",
+      "what": "An internal State Department vendor payment network remains offline two weeks after a breach resembling a phishing attack rather than a full hijack.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "source": "https://www.foxnews.com/us/state-department-global-vendor-payment-system-remains-two-weeks-cyber-breach",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/state-department-global-vendor-payment-system-remains-two-weeks-cyber-breach"
+        }
+      ]
+    },
+    {
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "category": "Tech",
+      "what": "Alleged tampering went on for 5 years.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+          "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/"
         }
       ]
     },
     {
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "category": "World",
-      "what": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "category": "Tech",
+      "what": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/"
         }
       ]
     },
     {
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "category": "World",
-      "what": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "title": "California orders wireless carriers to publish accurate signal strength maps",
+      "category": "Tech",
+      "what": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/"
         }
       ]
     },
     {
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "category": "World",
-      "what": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "category": "World",
-      "what": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "title": "Uncle Nearest founders arrested in $250M fraud scheme built on ‘fake’ whiskey barrel sales: feds",
+      "category": "U.S.",
+      "what": "The Uncle Nearest whiskey brand, named for Nathan \"Nearest\" Green, is at the center of a fraud case as prosecutors claim cognac funds paid personal debts.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.foxnews.com/us/uncle-nearest-founders-arrested-250m-fraud-scheme-built-fake-whiskey-barrel-sales-feds",
       "sources": [
         {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/uncle-nearest-founders-arrested-250m-fraud-scheme-built-fake-whiskey-barrel-sales-feds"
         }
       ]
     },
     {
-      "title": "NYC councilwoman blasts ‘carefully choreographed’ Democratic response to chef’s killing",
+      "title": "NBC hit with FCC referral over 'patently false' and ‘antisemitic’ ad",
       "category": "Politics",
-      "what": "Vickie Paladino accused Mayor Zohran Mamdani of using anti-hate calls to deflect scrutiny of criminal justice policies after chef Jacky Jie Cai Liang died.",
+      "what": "Jewish lawmakers claim an ad aired during NBC News' \"Saturday Night Live\" Thanksgiving special spread antisemitic rhetoric and plan an FCC referral.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/politics/nyc-councilwoman-blasts-carefully-choreographed-democratic-response-chefs-killing",
+      "source": "https://www.foxnews.com/politics/nbc-hit-fcc-referral-patently-false-antisemitic-ad",
       "sources": [
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/nyc-councilwoman-blasts-carefully-choreographed-democratic-response-chefs-killing"
+          "url": "https://www.foxnews.com/politics/nbc-hit-fcc-referral-patently-false-antisemitic-ad"
         }
       ]
     },
     {
-      "title": "US Air Force investigating whether F16 pilot was shot down by friendly fire over Strait of Hormuz",
+      "title": "Parents urged to check Christmas parade candy after metal screws found inside popular chocolate bars",
       "category": "U.S.",
-      "what": "The U.S. Air Force is investigating whether an F16 pilot was downed by friendly fire near the Strait of Hormuz while intercepting Iranian drones.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/us-air-force-investigating-f16-pilot-shot-down-friendly-fire-strait-hormuz",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/us-air-force-investigating-f16-pilot-shot-down-friendly-fire-strait-hormuz"
-        }
-      ]
-    },
-    {
-      "title": "Murdered Florida teen ID'd decades after mom's desperate plea – now police hunt for 2 men who may have answers",
-      "category": "U.S.",
-      "what": "DNA testing identified Dawn Celeste Steele's remains 44 years after she vanished from Broward County, answering part of her mother's plea to the FBI.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/murdered-florida-teen-identified-decades-after-moms-desperate-plea-police-hunt-2-men-may-have-answers",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/murdered-florida-teen-identified-decades-after-moms-desperate-plea-police-hunt-2-men-may-have-answers"
-        }
-      ]
-    },
-    {
-      "title": "Off-duty police officer charged with DWI after boozy holiday party ends in crash with victim in coma",
-      "category": "U.S.",
-      "what": "Off-duty NYPD Officer Kerry Virgilio allegedly drove drunk from a holiday party in New York City, leaving a pedestrian in a medically induced coma with brain bleed.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/off-duty-police-officer-charged-dwi-boozy-holiday-party-ends-crash-victim-coma",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/off-duty-police-officer-charged-dwi-boozy-holiday-party-ends-crash-victim-coma"
-        }
-      ]
-    },
-    {
-      "title": "Ex-police chief revealed as Missouri man who died of rare reaction after eating cheesesteak",
-      "category": "U.S.",
-      "what": "New Florence Police Chief Tyler Beasley died after eating a Philly cheesesteak and suffering a fatal reaction the Chief Mason Griffith Foundation links to a tick bite.",
+      "what": "North Carolina's Martin County Sheriff's Office reports screws were pushed into Twix, Rolo and Kinder Bueno bars at the Jamesville Christmas Parade.",
       "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
       "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/ex-police-chief-revealed-missouri-man-died-rare-reaction-eating-cheesesteak",
+      "source": "https://www.foxnews.com/us/parents-urged-check-christmas-parade-candy-after-metal-screws-found-inside-popular-chocolate-bars",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/ex-police-chief-revealed-missouri-man-died-rare-reaction-eating-cheesesteak"
+          "url": "https://www.foxnews.com/us/parents-urged-check-christmas-parade-candy-after-metal-screws-found-inside-popular-chocolate-bars"
         }
       ]
     },
     {
-      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-      "category": "Tech",
-      "what": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "category": "World",
+      "what": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "US official: China tested a new kind of space weapon nobody else has",
-      "category": "Tech",
-      "what": "\"China appears to have done something the United States has not done.\"",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "title": "Roberts catches liberal lawyer off guard, courtroom erupts in laughter: 'I have to admit'",
+      "category": "Politics",
+      "what": "Chief Justice John Roberts stunned the Supreme Court with an Aztec human sacrifice hypothetical while weighing parental standing in Washington state.",
+      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
+      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
+      "source": "https://www.foxnews.com/politics/roberts-catches-liberal-lawyer-off-guard-courtroom-erupts-laughter-i-have-to-admit",
       "sources": [
         {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/roberts-catches-liberal-lawyer-off-guard-courtroom-erupts-laughter-i-have-to-admit"
+        }
+      ]
+    },
+    {
+      "title": "Dems’ crime double standard on display in wake of Chinese migrant murder, lawmakers decry",
+      "category": "Politics",
+      "what": "Republican lawmakers claim a double standard over Jacky Liang's NYC subway death, contrasting it with Democrats' condemnation of Daniel Penny in 2023.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry"
+        }
+      ]
+    },
+    {
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "category": "World",
+      "what": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Family of Nevada woman killed by abusive ex-boyfriend says they begged police for help before slaying",
+      "category": "U.S.",
+      "what": "Allison Saul's family says they begged police for help before Colton Hyman, a convicted stalker, kidnapped her from Boulder City and killed her.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/family-nevada-woman-killed-abusive-ex-boyfriend-begged-police-help-slaying",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/family-nevada-woman-killed-abusive-ex-boyfriend-begged-police-help-slaying"
+        }
+      ]
+    },
+    {
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "category": "World",
+      "what": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
+      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
+      "source": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "category": "World",
+      "what": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "category": "World",
+      "what": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
+      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
+      "source": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+          "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
         }
       ]
     }
