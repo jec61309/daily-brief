@@ -1,10 +1,108 @@
 {
-  "date": "Sunday, December 13, 2026",
+  "date": "Monday, December 14, 2026",
   "stories": [
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US ",
+      "title": "James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today",
+      "category": "Politics",
+      "what": "Texas Sen.-elect James Talarico claimed federal immigration agents would arrest Joseph and Mary and lock baby Jesus inside a Texas detention cell if the Holy Family came to America.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/james-talarico-claims-ice-would-lock-up-baby-jesus-texas-holy-family-came-america-today"
+        }
+      ]
+    },
+    {
+      "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
+      "category": "Politics",
+      "what": "Philadelphia will host the 2028 Democratic National Convention Aug. 7-10, putting battleground Pennsylvania at the center of the party's White House push.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/democrats-pick-philadelphia-2028-convention-putting-battleground-pennsylvania-spotlight"
+        }
+      ]
+    },
+    {
+      "title": "Active shooter reported at College Mall near Indiana University's Bloomington campus",
+      "category": "U.S.",
+      "what": "Indiana University police had issued an emergency alert warning of a reported active shooter at College Mall, urging the public to avoid the area and seek shelter.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.foxnews.com/us/active-shooter-reported-college-mall-near-indiana-universitys-bloomington-campus",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/active-shooter-reported-college-mall-near-indiana-universitys-bloomington-campus"
+        }
+      ]
+    },
+    {
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "category": "World",
-      "what": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "what": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "DEA warns ‘pink cocaine’ can hide fentanyl as clubgoers gear up for New Year’s Eve celebrations",
+      "category": "U.S.",
+      "what": "As New Year's Eve nears, the DEA warns \"pink cocaine,\" or \"tusi,\" often hides fentanyl, with Houston agents seizing 63 pounds worth nearly $500,000.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/us/dea-warns-pink-cocaine-can-hide-fentanyl-clubgoers-gear-up-new-years-eve-celebrations",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/dea-warns-pink-cocaine-can-hide-fentanyl-clubgoers-gear-up-new-years-eve-celebrations"
+        }
+      ]
+    },
+    {
+      "title": "Trump to host Israel's new leader for pivotal talks in Florida after Netanyahu era",
+      "category": "Politics",
+      "what": "President Donald Trump will take a break from his holiday to host Israeli Prime Minister Gadi Eisenkot for talks on Iran, Gaza and other issues at Mar-a-Lago, a U.S. official says.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/trump-host-israels-new-leader-pivotal-talks-florida-after-netanyahu-era",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/trump-host-israels-new-leader-pivotal-talks-florida-after-netanyahu-era"
+        }
+      ]
+    },
+    {
+      "title": "Journey drummer Deen Castronovo dies aged 62",
+      "category": "World",
+      "what": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
+      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
+      "source": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US ",
+      "category": "World",
+      "what": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
       "source": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
@@ -12,164 +110,76 @@
         {
           "name": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/nyc-chefs-rally-raise-money-family-jie-cai-jacky-liang-chinese-chef-fatally-beaten-subway"
         }
       ]
     },
     {
-      "title": "Missing Texas mom may have been pushed off bridge after crash and eaten by alligators, prosecutor says",
-      "category": "U.S.",
-      "what": "Louisiana district attorney says missing Texas mother Christin Munn-Holliday was likely eaten by alligators after her high-speed crash on the Atchafalaya Basin Bridge.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/missing-texas-mom-pushed-off-bridge-crash-eaten-alligators-prosecutor-says",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/missing-texas-mom-pushed-off-bridge-crash-eaten-alligators-prosecutor-says"
-        }
-      ]
-    },
-    {
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
       "category": "World",
-      "what": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "why": "This could influence prices, jobs, markets, or the broader direction of the economy.",
-      "watch": "Watch for market reaction, policy responses, and whether the economic effects become more visible in coming weeks.",
-      "source": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "category": "World",
-      "what": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "category": "World",
-      "what": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "what": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Man allegedly confessed to Navy vet’s killing and walked free – until old recording caught up with him",
+      "title": "Open-cockpit biplane flips during scary landing on Florida beach; father, son walk away unhurt",
       "category": "U.S.",
-      "what": "Robert Larry Ray confessed to a fatal 1985 beating in Oviedo, Florida, then walked free. Police say his recorded admission led to a murder charge.",
+      "what": "Eyewitness video captures the Waco Classic YMF-5D biplane flipping over on Flagler Beach nine minutes after takeoff. Both aboard escaped uninjured.",
       "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
       "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/man-allegedly-confessed-navy-vets-killing-walked-free-until-old-recording-caught-him",
+      "source": "https://www.foxnews.com/us/open-cockpit-biplane-flips-emergency-landing-flagler-beach-father-son-walk-away-unhurt",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/man-allegedly-confessed-navy-vets-killing-walked-free-until-old-recording-caught-him"
+          "url": "https://www.foxnews.com/us/open-cockpit-biplane-flips-emergency-landing-flagler-beach-father-son-walk-away-unhurt"
         }
       ]
     },
     {
-      "title": "Senate passes funding bill to avert US government shutdown",
+      "title": "Two landscapers vanish from Oregon rental home, leaving phones, dog behind before woman's body washes ashore",
+      "category": "U.S.",
+      "what": "Misty Aalto and Cyrus Buchholz vanished while doing landscaping at an Otis, Oregon rental property, leaving phones and a dog behind before her body washed ashore.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/two-landscapers-vanish-oregon-rental-home-leaving-phones-dog-before-womans-body-washes-ashore",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/two-landscapers-vanish-oregon-rental-home-leaving-phones-dog-before-womans-body-washes-ashore"
+        }
+      ]
+    },
+    {
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "category": "Tech",
+      "what": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+        }
+      ]
+    },
+    {
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
       "category": "World",
-      "what": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "what": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
       "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
       "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Fox News True Crime Newsletter: Socialite killed, Mangione murder case, Kohberger takes aim at judge",
-      "category": "U.S.",
-      "what": "Stay up to date with the Fox News True Crime Newsletter, which brings you the latest cases ripped from the headlines, from crime to courts, legal and scandal.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-socialite-killed-mangione-murder-case-kohberger-takes-aim-judge",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/fox-news-true-crime-newsletter-socialite-killed-mangione-murder-case-kohberger-takes-aim-judge"
-        }
-      ]
-    },
-    {
-      "title": "Federal prosecutors compare Mangione's murder to terrorism, call him 'profoundly dangerous'",
-      "category": "U.S.",
-      "what": "Federal prosecutors compared Luigi Mangione's murder of UnitedHealthcare CEO Brian Thompson to terrorism, citing copycat murders, and are seeking life in prison.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/federal-prosecutors-compare-mangione-murder-terrorism-call-profoundly-dangerous",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/federal-prosecutors-compare-mangione-murder-terrorism-call-profoundly-dangerous"
-        }
-      ]
-    },
-    {
-      "title": "Biden was ‘proud’ of his clemency record; now, inmates he freed are accused of returning to their old crimes",
-      "category": "Politics",
-      "what": "Charles Edward Harrington, freed early by President Joe Biden's commutation, faces new crack cocaine-dealing charges while on supervised release, DOJ says.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/biden-proud-clemency-record-inmates-freed-accused-returning-old-crimes",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/biden-proud-clemency-record-inmates-freed-accused-returning-old-crimes"
-        }
-      ]
-    },
-    {
-      "title": "Outgoing GOP senators jeopardize key Trump diplomatic picks as Dem majority looms",
-      "category": "Politics",
-      "what": "Senate Majority Leader John Thune's en bloc plan to confirm 103 of Trump's nominees faces GOP infighting as Wesley Hunt's Saudi Arabia envoy bid stalls.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/outgoing-gop-senators-jeopardize-key-trump-diplomatic-picks-dem-majority-looms",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/outgoing-gop-senators-jeopardize-key-trump-diplomatic-picks-dem-majority-looms"
-        }
-      ]
-    },
-    {
-      "title": "AOC pushes back on Trump’s National Guard approach in wake of deadly NYC subway attack: ‘Challenging dynamic’",
-      "category": "Politics",
-      "what": "Alexandria Ocasio-Cortez says local police, not the National Guard, should handle NYC crime after the subway murder of Brooklyn chef Jacky Jie Cai Liang.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/aoc-pushes-back-trumps-national-guard-approach-wake-deadly-nyc-subway-attack-challenging-dynamic",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/aoc-pushes-back-trumps-national-guard-approach-wake-deadly-nyc-subway-attack-challenging-dynamic"
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -198,20 +208,6 @@
         {
           "name": "Ars Technica",
           "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
-        }
-      ]
-    },
-    {
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "category": "Tech",
-      "what": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
         }
       ]
     }
