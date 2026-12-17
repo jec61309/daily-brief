@@ -1,213 +1,217 @@
 {
-  "date": "Wednesday, December 16, 2026",
+  "date": "Thursday, December 17, 2026",
   "stories": [
     {
-      "title": "Illegal immigrant Lyft driver accused of raping passenger was released into US under Biden admin, DHS says",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "category": "World",
+      "what": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Ilhan Omar home raid takes new legal turn that could give Americans a firsthand look",
       "category": "Politics",
-      "what": "ICE has lodged a detainer against an illegal immigrant accused of raping a victim he picked up while working as a Lyft driver.",
+      "what": "Judicial Watch sues the Trump administration to force release of Homeland Security Investigations body camera footage from the raid on Ilhan Omar's home.",
       "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
       "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/politics/illegal-immigrant-lyft-driver-accused-raping-passenger-released-us-biden-admin-dhs",
+      "source": "https://www.foxnews.com/politics/ilhan-omar-home-raid-takes-new-legal-turn-could-give-americans-firsthand-look",
       "sources": [
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/illegal-immigrant-lyft-driver-accused-raping-passenger-released-us-biden-admin-dhs"
+          "url": "https://www.foxnews.com/politics/ilhan-omar-home-raid-takes-new-legal-turn-could-give-americans-firsthand-look"
         }
       ]
     },
     {
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-      "category": "World",
-      "what": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-      "category": "World",
-      "what": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
-      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "More than 12M visas issued without interviews or fingerprints under pandemic-era policy, watchdog finds",
+      "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
       "category": "Politics",
-      "what": "A watchdog report says the Biden White House eased visa rules despite warnings, allowing 12 million nonimmigrant visas without interviews or fingerprints.",
+      "what": "The House voted to override Trump’s veto of a bill requiring the Justice Department to release unredacted Jeffrey Epstein records. The measure now needs a two-thirds vote in the Senate.",
       "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
       "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/more-than-12m-visas-issued-without-interviews-fingerprints-under-pandemic-era-policy-watchdog-finds",
+      "source": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate",
       "sources": [
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/more-than-12m-visas-issued-without-interviews-fingerprints-under-pandemic-era-policy-watchdog-finds"
+          "url": "https://www.foxnews.com/politics/house-votes-override-trump-veto-epstein-files-bill-sends-measure-senate"
         }
       ]
     },
     {
-      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "title": "Top Trump official fired after months of clashes with Mike Waltz, vows to tell her story",
+      "category": "Politics",
+      "what": "Tammy Bruce says she has left the Trump administration after nearly two years. The Daily Mail reported she was fired amid a bitter feud with Mike Waltz.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/top-trump-official-announces-exit-after-months-clashes-mike-waltz-vows-tell-her-story",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/top-trump-official-announces-exit-after-months-clashes-mike-waltz-vows-tell-her-story"
+        }
+      ]
+    },
+    {
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "category": "World",
+      "what": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "category": "World",
+      "what": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
+      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
+      "source": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
       "category": "Tech",
-      "what": "US tech firms found Russian recruiters using their AI and social media tools.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "what": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+          "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
         }
       ]
     },
     {
-      "title": "Socialist mayor takes credit for LA homelessness overhaul as HUD chief calls her claim 'fake news'",
-      "category": "Politics",
-      "what": "LA Mayor Nithya Raman's new Department of Homelessness Response would give City Hall direct control of $900 million in annual homelessness spending.",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "category": "World",
+      "what": "The social media platform said it strongly disagreed with the decision and would be appealing.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/politics/socialist-mayor-takes-credit-la-homelessness-overhaul-hud-chief-calls-claim-fake-news",
+      "source": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/socialist-mayor-takes-credit-la-homelessness-overhaul-hud-chief-calls-claim-fake-news"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Treasury sanctions massive alleged Caribbean cocaine network located 50 miles from US shore",
-      "category": "U.S.",
-      "what": "The Treasury Department sanctioned 17 people and 6 companies in a Bahamas network accused of smuggling 15,000 kilograms of cocaine into the U.S. yearly.",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "category": "World",
+      "what": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "category": "Tech",
+      "what": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/treasury-sanctions-massive-alleged-caribbean-cocaine-network-located-50-miles-us-shore",
+      "source": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+        }
+      ]
+    },
+    {
+      "title": "Amazon warns it will move delivery operations if Mamdani-backed bill becomes law and more top headlines",
+      "category": "U.S.",
+      "what": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.foxnews.com/us/amazon-warns-move-delivery-operations-mamdani-backed-bill-becomes-law-more-top-headlines",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/treasury-sanctions-massive-alleged-caribbean-cocaine-network-located-50-miles-us-shore"
+          "url": "https://www.foxnews.com/us/amazon-warns-move-delivery-operations-mamdani-backed-bill-becomes-law-more-top-headlines"
+        },
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas"
         }
       ]
     },
     {
-      "title": "NYPD detectives' union backs proposal to add 580 officers to ranks after Jacky Liang killing",
+      "title": "ESA member states approve 1% of funding required for human spaceflight program",
+      "category": "Tech",
+      "what": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
+        }
+      ]
+    },
+    {
+      "title": "Torn-open gifts, 30 stab wounds and missing gun offer key clues in Tennessee official’s homicide",
       "category": "U.S.",
-      "what": "The Detectives' Endowment Association backs hiring 580 new NYPD officers after Jacky Liang's subway killing, setting up a clash with Mayor Zohran Mamdani.",
+      "what": "Liberty Alderwoman Connie Martin was found stabbed 30 times, and a former FBI profiler says the scene points to a personal attack staged as a robbery.",
       "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
       "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/nypd-detectives-union-backs-proposal-add-580-officers-ranks-after-jacky-liang-killing",
+      "source": "https://www.foxnews.com/us/torn-open-gifts-30-stab-wounds-missing-gun-key-clues-tennessee-officials-homicide",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/nypd-detectives-union-backs-proposal-add-580-officers-ranks-after-jacky-liang-killing"
+          "url": "https://www.foxnews.com/us/torn-open-gifts-30-stab-wounds-missing-gun-key-clues-tennessee-officials-homicide"
         }
       ]
     },
     {
-      "title": "Child of Chinese illegal immigrants in US custody in connection to attempted bombing at Air Force base",
+      "title": "Minnesota prosecutor who charged Border Patrol agent drew outrage over no-prison plea deals in murder cases",
       "category": "U.S.",
-      "what": "Alen Zheng, accused of planting a homemade explosive at MacDill Air Force Base, reportedly was booked into the Pinellas County Jail in Florida.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/us/child-chinese-illegal-immigrants-us-custody-connection-attempted-bombing-air-force-base",
+      "what": "Mary Moriarty's juvenile plea deals in the Zaria McKeever murder drew a rare intervention by Gov. Tim Walz, who stripped her office of the prosecution.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/minnesota-prosecutor-charged-border-agent-drew-outrage-no-prison-plea-deals-murder-cases",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/child-chinese-illegal-immigrants-us-custody-connection-attempted-bombing-air-force-base"
+          "url": "https://www.foxnews.com/us/minnesota-prosecutor-charged-border-agent-drew-outrage-no-prison-plea-deals-murder-cases"
         }
       ]
     },
     {
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "category": "Tech",
-      "what": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-        }
-      ]
-    },
-    {
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "category": "World",
-      "what": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "category": "World",
-      "what": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Licensed gun owner turns tables on armed robbery crew in deadly shooting: report",
+      "title": "FBI targets violent repeat offenders in NYC subway system with new federal crackdown",
       "category": "U.S.",
-      "what": "A legal gun owner walked free after a reported botched robbery in Queens left one man dead, as the District Attorney weighs possible charges.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/us/licensed-gun-owner-turns-tables-armed-robbery-crew-deadly-shooting-report",
+      "what": "FBI Director Kash Patel says \"Operation Safe Passage\" will send federal prosecutors into the New York City subway system to crush violent crime.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/licensed-gun-owner-turns-tables-armed-robbery-crew-deadly-shooting-report"
-        }
-      ]
-    },
-    {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "category": "World",
-      "what": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Everyone's pivoting to military space—except this deep space startup",
-      "category": "Tech",
-      "what": "Can one build a profitable space company whose primary purpose is space exploration?",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
+          "url": "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown"
         }
       ]
     }
