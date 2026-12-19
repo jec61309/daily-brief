@@ -1,45 +1,171 @@
 {
-  "date": "Friday, December 18, 2026",
+  "date": "Saturday, December 19, 2026",
   "stories": [
     {
-      "title": "German states back commission to assess possible ban on far-right AfD",
+      "title": "US intelligence completes 2026 midterm assessment, sends classified report to Trump",
+      "category": "Politics",
+      "what": "U.S. intelligence agencies delivered classified findings on foreign interference in the 2026 midterm elections to Trump, Cabinet members and Congress.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump"
+        }
+      ]
+    },
+    {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "category": "World",
-      "what": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "what": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "ICE arrests illegal alien accused of attacking girl under 13 after 'sanctuary politicians' ignored detainers",
+      "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
+      "category": "Politics",
+      "what": "Donald Trump and To Lam announced a Vietnam trade deal at the G20 summit, and the White House says Vietnam will eliminate tariffs on most U.S. exports.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027"
+        }
+      ]
+    },
+    {
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "category": "World",
+      "what": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
+      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
+      "source": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Ohio ‘house of horrors’: How 16 ‘almost feral’ kids were kept hidden in plain sight for years",
       "category": "U.S.",
-      "what": "ICE arrested Brayan Fernando Seija-Quevedo, accused of raping a girl under 13, after DHS says Fairfax County twice refused to honor detainers.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/us/ice-arrests-illegal-alien-accused-attacking-girl-under-13-sanctuary-politicians-ignored-detainers",
+      "what": "Filmmaker Stephanie Lydecker reveals how the Siders family allegedly swapped small groups of kids so Ohio neighbors never saw them all together.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/us/ohio-house-horrors-16-almost-feral-kids-kept-hidden-plain-sight-years",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/ice-arrests-illegal-alien-accused-attacking-girl-under-13-sanctuary-politicians-ignored-detainers"
+          "url": "https://www.foxnews.com/us/ohio-house-horrors-16-almost-feral-kids-kept-hidden-plain-sight-years"
         }
       ]
     },
     {
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "title": "Trump wanted FISA dead — now his admin is trying last-ditch effort to resuscitate it",
+      "category": "Politics",
+      "what": "Rep. Andrew Clyde demands a Fourth Amendment warrant for FISA searches as Donald Trump's administration pushes Congress to reauthorize Section 702.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/trump-wanted-fisa-dead-now-his-admin-trying-last-ditch-effort-resuscitate-it",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/trump-wanted-fisa-dead-now-his-admin-trying-last-ditch-effort-resuscitate-it"
+        }
+      ]
+    },
+    {
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "category": "World",
+      "what": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
+      "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
+      "source": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Trump aims to cement lax methane rules for oil and gas",
       "category": "Tech",
-      "what": "Is one-handed use obsolete?",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+      "what": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/"
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+        }
+      ]
+    },
+    {
+      "title": "Missing hacker’s plane found in Canada as he reportedly escapes to Russia after judge’s mistake",
+      "category": "U.S.",
+      "what": "Andrew Mahn's plane was found abandoned in Canada as the New Hampshire fugitive's reported flight ends, with John Mark Dougan claiming he's in Moscow.",
+      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
+      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
+      "source": "https://www.foxnews.com/us/missing-hackers-plane-found-canada-escapes-russia-judges-mistake",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/missing-hackers-plane-found-canada-escapes-russia-judges-mistake"
+        }
+      ]
+    },
+    {
+      "title": "NYC hospital allegedly prescribed drugs to 46 pregnant women without informed consent, state finds",
+      "category": "U.S.",
+      "what": "New York City's St. John's Episcopal Hospital allegedly gave 46 pregnant patients medications without informed consent. Hochul vows accountability.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/nyc-hospital-allegedly-prescribed-drugs-46-pregnant-women-without-informed-consent-state-finds",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/nyc-hospital-allegedly-prescribed-drugs-46-pregnant-women-without-informed-consent-state-finds"
+        }
+      ]
+    },
+    {
+      "title": "MICHAEL RUIZ: Slain CEO's brother delivers rebuke that makes killer Luigi Mangione scrap his sentencing speech",
+      "category": "U.S.",
+      "what": "Luigi Mangione agreed with Mark Thompson that killing UnitedHealthcare CEO Brian Thompson was \"weak\" as his state murder trial looms early next year.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/us/michael-ruiz-slain-ceos-brother-delivers-rebuke-makes-killer-luigi-mangione-scrap-sentencing-speech",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/michael-ruiz-slain-ceos-brother-delivers-rebuke-makes-killer-luigi-mangione-scrap-sentencing-speech"
+        }
+      ]
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "category": "World",
+      "what": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -58,160 +184,30 @@
       ]
     },
     {
-      "title": "Powerful House committee refers GOP lawmaker to DOJ over alleged campaign finance violations",
-      "category": "Politics",
-      "what": "The Republican House Ethics Committee cited substantial evidence that Andy Ogles flouted campaign finance rules, referring him to the Justice Department.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/powerful-house-committee-refers-gop-lawmaker-doj-over-alleged-campaign-finance-violations",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/powerful-house-committee-refers-gop-lawmaker-doj-over-alleged-campaign-finance-violations"
-        }
-      ]
-    },
-    {
-      "title": "Biden-era Air Force college policy required DEI in faculty hiring: Pentagon report",
-      "category": "Politics",
-      "what": "A Pentagon task force report says Air University used DEI criteria in faculty hiring, calling the policy a critical deficiency against executive orders.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/biden-era-air-force-college-policy-required-dei-faculty-hiring-pentagon-report",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/biden-era-air-force-college-policy-required-dei-faculty-hiring-pentagon-report"
-        }
-      ]
-    },
-    {
-      "title": "PHOTOS: California Dem accused of barging into jail restroom to film ICE",
-      "category": "Politics",
-      "what": "A Bay Area board chairwoman allegedly recorded ICE agents in a Redwood City restroom, and ICE says charges are now being considered against Noelia Corzo.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/politics/photos-california-dem-accused-barging-jail-restroom-film-ice",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/photos-california-dem-accused-barging-jail-restroom-film-ice"
-        }
-      ]
-    },
-    {
-      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "category": "World",
-      "what": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Luigi Mangione faces federal sentencing in the fatal shooting of UnitedHealthcare CEO and more top headlines",
-      "category": "U.S.",
-      "what": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/luigi-mangione-faces-federal-sentencing-fatal-shooting-unitedhealthcare-ceo-more-top-headlines",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/luigi-mangione-faces-federal-sentencing-fatal-shooting-unitedhealthcare-ceo-more-top-headlines"
-        }
-      ]
-    },
-    {
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "category": "World",
-      "what": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
       "category": "Tech",
-      "what": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "what": "During recycling, the carbon dioxide gets captured into a mineral.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "source": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+          "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
         }
       ]
     },
     {
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "category": "World",
-      "what": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutiny over his life before killing",
-      "category": "U.S.",
-      "what": "Luigi Mangione faces federal sentencing in New York over stalking charges in the Brian Thompson killing, with prosecutors seeking life in prison.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-bid-mercy-invites-scrutiny-life-before-killing",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/michael-ruiz-luigi-mangione-bid-mercy-invites-scrutiny-life-before-killing"
-        }
-      ]
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
-      "category": "U.S.",
-      "what": "Elizabeth Holmes claims prosecutors hid 28 million Theranos files with patient data that her team says could have changed the outcome of her trial.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "category": "Tech",
-      "what": "OpenAI canceled plans to unveil the gadget this year.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "what": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
         }
       ]
     }
