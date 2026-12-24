@@ -1,213 +1,217 @@
 {
-  "date": "Wednesday, December 23, 2026",
+  "date": "Thursday, December 24, 2026",
   "stories": [
     {
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "category": "Tech",
-      "what": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
-        }
-      ]
-    },
-    {
-      "title": "Remains found in trash bag believed to be 3-year-old Massachusetts girl last seen a year ago",
-      "category": "U.S.",
-      "what": "Human remains found in a trash bag in a towed vehicle are believed to be those of Isla Walsh, as cadaver dogs narrowed a search of over 8,000 vehicles.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/remains-found-trash-bag-believed-3-year-old-massachusetts-girl-last-seen-year-ago",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/remains-found-trash-bag-believed-3-year-old-massachusetts-girl-last-seen-year-ago"
-        }
-      ]
-    },
-    {
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "category": "Tech",
-      "what": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
-        }
-      ]
-    },
-    {
-      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-      "category": "Tech",
-      "what": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/"
-        }
-      ]
-    },
-    {
-      "title": "NYPD Christmas tree and menorah abruptly removed from office, then replaced: ‘A mistake’",
-      "category": "U.S.",
-      "what": "The NYPD says a Christmas tree and menorah removed from a New York City transit command days before Christmas were a mistake and have been restored.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/nypd-christmas-tree-menorah-abruptly-removed-office-replaced-a-mistake",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/nypd-christmas-tree-menorah-abruptly-removed-office-replaced-a-mistake"
-        }
-      ]
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
       "category": "World",
-      "what": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "what": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "United flight to Las Vegas aborts landing when high winds rock aircraft",
-      "category": "U.S.",
-      "what": "Video shows United Airlines Flight 652 rocked by crosswinds at Harry Reid International Airport as its wingtip nearly hits the tarmac in Las Vegas.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/united-flight-las-vegas-aborts-landing-high-winds-rock-aircraft",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/united-flight-las-vegas-aborts-landing-high-winds-rock-aircraft"
-        }
-      ]
-    },
-    {
-      "title": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
+      "title": "GOP push to keep Sharia law out of government programs moves to statehouses",
       "category": "Politics",
-      "what": "Federal prosecutors probing the Dobbs leak face limits after the Supreme Court reportedly invoked judicial deliberative privilege in an October memo.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj",
+      "what": "Minnesota and Indiana Republicans are working with the congressional Sharia Free America Caucus on bills targeting Sharia-compliant taxpayer programs.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/gop-push-keep-sharia-law-out-government-programs-moves-statehouses",
       "sources": [
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj"
+          "url": "https://www.foxnews.com/politics/gop-push-keep-sharia-law-out-government-programs-moves-statehouses"
         }
       ]
     },
     {
-      "title": "Leaked tapes expose SPLC’s internal battles, capture top official admitting ‘we are hypocrites’: report",
-      "category": "Politics",
-      "what": "Leaked audio and memos reveal internal discord at the Southern Poverty Law Center, with Morris Dees allegedly making racist and sexually harassing remarks.",
-      "why": "This matters because it may influence legislation, executive action, or the national political mood.",
-      "watch": "Watch for the next policy move, official statement, or signs that this issue is gaining political momentum.",
-      "source": "https://www.foxnews.com/politics/leaked-tapes-expose-splc-internal-battles-capture-top-official-admitting-we-are-hypocrites-report",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/leaked-tapes-expose-splc-internal-battles-capture-top-official-admitting-we-are-hypocrites-report"
-        }
-      ]
-    },
-    {
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches ",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "category": "World",
-      "what": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "category": "World",
-      "what": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Squatters are trying to ‘steal time,’ lawyer warns homeowners after alleged $2.3M mansion takeover",
-      "category": "U.S.",
-      "what": "Attorney Adam Van Grack warns Maryland squatters exploit lengthy court proceedings to stay in vacant homes, as a new law targets fraudulent leases.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/us/squatters-trying-steal-time-lawyer-warns-homeowners-alleged-2-3m-mansion-takeover",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/squatters-trying-steal-time-lawyer-warns-homeowners-alleged-2-3m-mansion-takeover"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "category": "World",
-      "what": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
-      "category": "Politics",
-      "what": "New York City teachers' pension divestment push targets Israeli corporations as 419 delegates back advancing the UFT resolution before its defeat.",
-      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
-      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/anti-israel-campaigners-suffer-setback-major-union-blocks-pension-divestment-push-for-now",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/anti-israel-campaigners-suffer-setback-major-union-blocks-pension-divestment-push-for-now"
-        }
-      ]
-    },
-    {
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "category": "World",
-      "what": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "what": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
       "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
       "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Brooklyn man's death after single subway punch marks 11th transit homicide of 2026 with killer at large",
+      "category": "U.S.",
+      "what": "Arnulso Felipe Suchite's subway death was ruled a homicide, becoming New York City's 11th transit homicide this year as the NYPD investigation continues.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/brooklyn-mans-death-single-subway-punch-marks-11th-transit-homicide-2026-killer-large",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/brooklyn-mans-death-single-subway-punch-marks-11th-transit-homicide-2026-killer-large"
+        }
+      ]
+    },
+    {
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "category": "Tech",
+      "what": "Watching Earth from spacecraft to understand what living planets look like.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
+        }
+      ]
+    },
+    {
+      "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
+      "category": "Politics",
+      "what": "Three teens are accused of killing Brooklyn chef Jacky Liang in a New York City subway, and Democratic lawmakers are split on whether it was a hate crime.",
+      "why": "This matters because it may influence legislation, executive action, or the national political mood.",
+      "watch": "Watch for the next policy move, official statement, or signs that this issue is gaining political momentum.",
+      "source": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh"
+        }
+      ]
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "category": "World",
+      "what": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "category": "World",
+      "what": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
+      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
+      "source": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "category": "World",
+      "what": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "category": "Tech",
+      "what": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
+        }
+      ]
+    },
+    {
+      "title": "'Even my many enemies': Trump's most memorable holiday greetings through the years",
+      "category": "Politics",
+      "what": "Donald Trump's holiday messages have ranged from a viral Cinco de Mayo taco bowl post to a Thanksgiving note saying he loves his enemies, sometimes.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/even-my-many-enemies-trumps-most-memorable-holiday-greetings-through-years",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/even-my-many-enemies-trumps-most-memorable-holiday-greetings-through-years"
+        }
+      ]
+    },
+    {
+      "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Bully for Mamdani",
+      "category": "U.S.",
+      "what": "Fox News' \"Antisemitism Exposed\" newsletter brings you stories on the rising anti-Jewish prejudice across the U.S. and the world.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-bully-mamdani",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/fox-news-antisemitism-exposed-newsletter-bully-mamdani"
+        }
+      ]
+    },
+    {
+      "title": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines",
+      "category": "U.S.",
+      "what": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
+      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
+      "source": "https://www.foxnews.com/us/christmas-comes-early-trump-federal-judge-tosses-lawsuit-more-top-headlines",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/christmas-comes-early-trump-federal-judge-tosses-lawsuit-more-top-headlines"
+        },
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed"
+        }
+      ]
+    },
+    {
+      "title": "ASRA NOMANI: Prominent Muslim scholar arrested for attempted murder after years as secret online provocateur",
+      "category": "U.S.",
+      "what": "Muslim scholar Javad Tauseef Hashmi, exposed as troll \"Danios\" of LoonWatch, faces attempted murder charges after a domestic violence arrest, records show.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/asra-nomani-prominent-muslim-scholar-arrested-attempted-murder-years-secret-online-provocateur",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/asra-nomani-prominent-muslim-scholar-arrested-attempted-murder-years-secret-online-provocateur"
+        }
+      ]
+    },
+    {
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "category": "Tech",
+      "what": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
         }
       ]
     }
