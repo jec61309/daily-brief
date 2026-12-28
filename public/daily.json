@@ -1,213 +1,213 @@
 {
-  "date": "Sunday, December 27, 2026",
+  "date": "Monday, December 28, 2026",
   "stories": [
     {
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "title": "MICHAEL RUIZ: Lindsay Clancy wants cameras at her retrial — and prosecutors don't",
+      "category": "U.S.",
+      "what": "Kevin Reddington says prosecutors offered no evidence cameras hurt Lindsay Clancy's first trial, calling real video the answer to false clips.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/michael-ruiz-lindsay-clancy-wants-cameras-retrial-prosecutors-dont",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/michael-ruiz-lindsay-clancy-wants-cameras-retrial-prosecutors-dont"
+        }
+      ]
+    },
+    {
+      "title": "Scientists turned fish cells into lasers",
+      "category": "Tech",
+      "what": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+        }
+      ]
+    },
+    {
+      "title": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump",
+      "category": "Politics",
+      "what": "JD Vance was absent from Donald Trump's Mar-a-Lago appearance after the Havana Harbor strike, but a source says he was kept fully apprised of it.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/vance-misses-second-major-trump-military-briefing-year-cuba-strikes-rubio-flanks-trump",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/vance-misses-second-major-trump-military-briefing-year-cuba-strikes-rubio-flanks-trump"
+        }
+      ]
+    },
+    {
+      "title": "Venezuela opposition leader Machado throws support behind Trump strikes against Cuba as Democrats push back",
+      "category": "Politics",
+      "what": "María Corina Machado, a 2025 Nobel Peace Prize laureate, backs Donald Trump's Cuba strikes, calling the island's freedom a moral imperative.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/venezuela-opposition-leader-machado-throws-support-behind-trump-strikes-against-cuba-democrats-push-back",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/venezuela-opposition-leader-machado-throws-support-behind-trump-strikes-against-cuba-democrats-push-back"
+        }
+      ]
+    },
+    {
+      "title": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
+      "category": "Politics",
+      "what": "Cuban Ambassador Ernesto Soberon Guzman denies Cuba built weapons to strike the U.S., calls America the \"only aggressor,\" and demands emergency U.N. talks.",
+      "why": "This matters because it may influence legislation, executive action, or the national political mood.",
+      "watch": "Watch for the next policy move, official statement, or signs that this issue is gaining political momentum.",
+      "source": "https://www.foxnews.com/politics/cuba-denies-developing-drone-weapons-attack-us-calls-emergency-un-meeting",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/cuba-denies-developing-drone-weapons-attack-us-calls-emergency-un-meeting"
+        }
+      ]
+    },
+    {
+      "title": "MICHAEL RUIZ: Idaho victims' friend offers explanation for roommate's delayed 911 call in police video",
+      "category": "U.S.",
+      "what": "New police interviews in the University of Idaho murders reveal why Dylan Mortensen waited nearly 12 hours to call 911 after seeing an intruder.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/us/michael-ruiz-idaho-victims-friend-offers-explanation-roommate-delayed-911-call-police-video",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/michael-ruiz-idaho-victims-friend-offers-explanation-roommate-delayed-911-call-police-video"
+        }
+      ]
+    },
+    {
+      "title": "Why zombie-ant corpses linger longer",
+      "category": "Tech",
+      "what": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/"
+        }
+      ]
+    },
+    {
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "category": "Tech",
+      "what": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+        }
+      ]
+    },
+    {
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
       "category": "World",
-      "what": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "what": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
+      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
+      "source": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Police officers killed in line of duty in 2026 hailed as heroes who saved lives",
+      "category": "U.S.",
+      "what": "Over 90 law enforcement officers died in the line of duty in 2026, the Officer Down Memorial Page reports, from shootings, crashes and medical emergencies.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.foxnews.com/us/police-officers-killed-line-duty-2026-hailed-heroes-saved-lives",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/police-officers-killed-line-duty-2026-hailed-heroes-saved-lives"
+        }
+      ]
+    },
+    {
+      "title": "Florida repeat offender spared prison time before allegedly murdering mother, 10-year-old son",
+      "category": "U.S.",
+      "what": "Antwan Edwards, with 12 prior felonies, avoided a three-year prison minimum in a Florida plea deal, then was accused of murder while on probation.",
       "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
       "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
-      "category": "Politics",
-      "what": "The Maldives' Christmas directive sparked global backlash, exposing tensions between Islam's role in law and a tourism industry worth 21% of GDP.",
-      "why": "This could influence prices, jobs, markets, or the broader direction of the economy.",
-      "watch": "Watch for market reaction, policy responses, and whether the economic effects become more visible in coming weeks.",
-      "source": "https://www.foxnews.com/politics/christmas-uproar-exposes-clash-maldives-religious-rules-tourism-economy",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/christmas-uproar-exposes-clash-maldives-religious-rules-tourism-economy"
-        }
-      ]
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "category": "World",
-      "what": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "California spends billions on 'shadow welfare' for illegal immigrants. Can Trump rein it in?",
-      "category": "Politics",
-      "what": "California Sen. Roger Niello says Medi-Cal for illegal immigrants costs about $11 billion, far above forecasts, as Trump weighs federal leverage.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/politics/california-spends-billions-shadow-welfare-illegal-immigrants-can-trump-rein-it-in",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/california-spends-billions-shadow-welfare-illegal-immigrants-can-trump-rein-it-in"
-        }
-      ]
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "category": "World",
-      "what": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Nancy Guthrie's cleared son-in-law recalls final pizza night amid persistent online attacks",
-      "category": "U.S.",
-      "what": "Tommaso Cioni says conspiracy theorists have vilified him despite investigators ruling him out in Nancy Guthrie's Tucson kidnapping nearly 11 months ago.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/us/nancy-guthrie-cleared-son-in-law-recalls-final-pizza-night-amid-persistent-online-attacks",
+      "source": "https://www.foxnews.com/us/florida-repeat-offender-spared-prison-time-before-allegedly-murdering-mother-10-year-old-son",
       "sources": [
         {
           "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/nancy-guthrie-cleared-son-in-law-recalls-final-pizza-night-amid-persistent-online-attacks"
+          "url": "https://www.foxnews.com/us/florida-repeat-offender-spared-prison-time-before-allegedly-murdering-mother-10-year-old-son"
         }
       ]
     },
     {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
       "category": "World",
-      "what": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "what": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Missing hiker found dead in flooded New Hampshire river after 40-hour Christmas Eve search",
-      "category": "U.S.",
-      "what": "A 40-hour search and rescue effort near Mount Washington ended when crews recovered a missing hiker's body from the flooded Ellis River in New Hampshire.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/missing-hiker-found-dead-flooded-new-hampshire-river-40-hour-christmas-eve-search",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/missing-hiker-found-dead-flooded-new-hampshire-river-40-hour-christmas-eve-search"
-        }
-      ]
-    },
-    {
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
       "category": "World",
-      "what": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "what": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Shooting at major NJ mall draws massive police response, yet suspect escapes",
-      "category": "U.S.",
-      "what": "A gunman remains at large after firing inside New Jersey's American Dream mall, triggering a shelter-in-place order and a five-hour police sweep.",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "category": "World",
+      "what": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/shooting-major-nj-mall-draws-massive-police-response-suspect-escapes",
+      "source": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/shooting-major-nj-mall-draws-massive-police-response-suspect-escapes"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
-      "category": "Politics",
-      "what": "Dmitry Zaguzin, who spied for Ukraine before defecting, says fear and money, not patriotism, keep Russian soldiers fighting Vladimir Putin's war.",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "category": "World",
+      "what": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
+      "source": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties"
-        }
-      ]
-    },
-    {
-      "title": "Florida woman arrested 56 years after husband's headless body found on rural New York roadside",
-      "category": "U.S.",
-      "what": "Darleen Allen, 86, faces a murder charge after DNA identified her husband Clyde A. Coppage's headless, handless body found on a New York road in 1970.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/florida-woman-arrested-56-years-after-husband-headless-body-found-rural-new-york-roadside",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/florida-woman-arrested-56-years-after-husband-headless-body-found-rural-new-york-roadside"
-        }
-      ]
-    },
-    {
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "category": "Tech",
-      "what": "This holiday season, give the gift of repairability.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
-        }
-      ]
-    },
-    {
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "category": "Tech",
-      "what": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
-        }
-      ]
-    },
-    {
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "category": "Tech",
-      "what": "Watching Earth from spacecraft to understand what living planets look like.",
-      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
-      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
-      "source": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
