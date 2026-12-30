@@ -1,213 +1,217 @@
 {
-  "date": "Tuesday, December 29, 2026",
+  "date": "Wednesday, December 30, 2026",
   "stories": [
     {
-      "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
-      "category": "Politics",
-      "what": "During Tuesday's United Nations Security Council meeting, António Guterres condemned the U.S. strikes on Cuba as a violation of international law.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
-      "sources": [
-        {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
-        }
-      ]
-    },
-    {
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "category": "World",
-      "what": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "MICHAEL RUIZ: Lead detective finally describes Bryan Kohberger’s motive",
-      "category": "U.S.",
-      "what": "Idaho State Police Sgt. Darren Gilbertson reveals Bryan Kohberger's motive in the University of Idaho murders in the new \"One Night in Idaho\" docuseries.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/michael-ruiz-lead-detective-describes-bryan-kohberger-motive",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/michael-ruiz-lead-detective-describes-bryan-kohberger-motive"
-        }
-      ]
-    },
-    {
-      "title": "University of Michigan clinician killed in apparently random shooting while visiting family for Christmas",
-      "category": "U.S.",
-      "what": "Kristin Carnahan, a University of Michigan clinician, was allegedly shot and killed by Curtis Lee Spivey in Georgia, with prosecutors calling it random.",
-      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
-      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
-      "source": "https://www.foxnews.com/us/university-michigan-clinician-killed-apparently-random-shooting-visiting-family-christmas",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/university-michigan-clinician-killed-apparently-random-shooting-visiting-family-christmas"
-        }
-      ]
-    },
-    {
-      "title": "Mother in coma after boyfriend doused her in kerosene, set her on fire on Christmas: police",
-      "category": "U.S.",
-      "what": "Abigail \"Abby\" Fosdick, a Eureka, California mother of two, is in a medically induced coma after police say her boyfriend set her on fire on Christmas day.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/mother-coma-boyfriend-doused-kerosene-set-fire-christmas-police",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/mother-coma-boyfriend-doused-kerosene-set-fire-christmas-police"
-        }
-      ]
-    },
-    {
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "category": "World",
-      "what": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
-      "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "category": "World",
-      "what": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
-      "category": "Politics",
-      "what": "Alina Fernandez, Fidel Castro's daughter, says her family in Havana must \"realize you have lost\" after the Trump administration launched strikes on Cuba.",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "category": "Tech",
+      "what": "The administration's approach to science is even more confused than it needs to be.",
       "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
       "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
+      "source": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
       "sources": [
         {
-          "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/"
         }
       ]
     },
     {
-      "title": "US strike on Havana in maps and images",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
       "category": "World",
-      "what": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "what": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
       "why": "This could influence global stability, diplomacy, or economic conditions beyond a single country.",
       "watch": "Watch for follow-up moves from governments, international organizations, and any broader regional effects.",
-      "source": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "category": "Tech",
-      "what": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "category": "World",
+      "what": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
+      "category": "Politics",
+      "what": "New York City officials say no credible threats loom over the Times Square New Year's Eve ball drop, citing a heightened environment from the Iran war.",
       "why": "This could affect international stability, security calculations, and the direction of global diplomacy.",
       "watch": "Watch for retaliation, diplomatic statements, and whether allies or major powers shift their posture.",
-      "source": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
-        }
-      ]
-    },
-    {
-      "title": "Before-and-after images show scale of US bombing raid on naval shipyard in Cuba and more top headlines",
-      "category": "U.S.",
-      "what": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.foxnews.com/us/before-and-after-images-show-scale-us-bombing-raid-naval-shipyard-cuba-more-top-headlines",
-      "sources": [
-        {
-          "name": "Fox U.S.",
-          "url": "https://www.foxnews.com/us/before-and-after-images-show-scale-us-bombing-raid-naval-shipyard-cuba-more-top-headlines"
-        }
-      ]
-    },
-    {
-      "title": "Film Technica: Our top picks for the best films of 2026",
-      "category": "Tech",
-      "what": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
-      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
-      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-      "sources": [
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/"
-        }
-      ]
-    },
-    {
-      "title": "Whistleblower lawsuit rocks Minnesota as insider exposes disturbing retaliation over fraud warnings: 'Gagged'",
-      "category": "Politics",
-      "what": "Minnesota whistleblower Faye Bernstein says the Department of Human Services retaliated for nearly eight years after she warned of fraud vulnerabilities.",
-      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
-      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
-      "source": "https://www.foxnews.com/politics/whistleblower-lawsuit-rocks-minnesota-insider-exposes-disturbing-retaliation-fraud-warnings-gagged",
+      "source": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
       "sources": [
         {
           "name": "Fox Politics",
-          "url": "https://www.foxnews.com/politics/whistleblower-lawsuit-rocks-minnesota-insider-exposes-disturbing-retaliation-fraud-warnings-gagged"
+          "url": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration"
         }
       ]
     },
     {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
       "category": "World",
-      "what": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "what": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
       "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
       "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
-      "source": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "source": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "sources": [
         {
           "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Trump's attempts to prop up coal aren't working",
-      "category": "Tech",
-      "what": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "category": "World",
+      "what": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "why": "This matters because technology decisions increasingly shape business, policy, and everyday life.",
+      "watch": "Watch for competitor responses, regulatory attention, and signs of broader adoption or pushback.",
+      "source": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "category": "World",
+      "what": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
       "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
       "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
-      "source": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "source": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Five NYPD officers responding to 911 call injured during apparent stabbing",
+      "category": "U.S.",
+      "what": "Five New York Police Department officers were injured after a man stabbed one in the neck during a Washington Heights encounter; the suspect is in custody.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/five-nypd-officers-responding-911-call-injured-during-apparent-stabbing",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/five-nypd-officers-responding-911-call-injured-during-apparent-stabbing"
+        }
+      ]
+    },
+    {
+      "title": "MICHAEL RUIZ: NYPD slams serial killer fears as 'conspiracy theory' ahead of New Year's Eve ball drop",
+      "category": "U.S.",
+      "what": "Councilman Phil Wong pressed the NYPD to explore serial killer fears after Keith Nakanishi became the fourth man found dead in Newtown Creek in three years.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/michael-ruiz-nypd-slams-serial-killer-fears-conspiracy-theory-ahead-new-years-eve-ball-drop",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/michael-ruiz-nypd-slams-serial-killer-fears-conspiracy-theory-ahead-new-years-eve-ball-drop"
+        }
+      ]
+    },
+    {
+      "title": "FLASHBACK: Inside AOC's Soros-backed trip through Latin America — from luxury hotels to communist meetings",
+      "category": "Politics",
+      "what": "Alexandria Ocasio-Cortez's Soros-funded Latin America trip included luxury hotels and meetings with Communist Party officials, congressional filings show.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/flashback-inside-aocs-soros-backed-trip-latin-america-luxury-hotels-communist-meetings",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/flashback-inside-aocs-soros-backed-trip-latin-america-luxury-hotels-communist-meetings"
+        }
+      ]
+    },
+    {
+      "title": "Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties",
+      "category": "Politics",
+      "what": "James Uthmeier says a Florida murder warrant against Raul Castro blocks any presidential pardon as Trump's Cuba strikes hit missile sites near Key West.",
+      "why": "This matters because it could affect elections, legislation, or the broader national political climate.",
+      "watch": "Watch for polling shifts, legislative movement, campaign reactions, or the next public response from key officials.",
+      "source": "https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties",
+      "sources": [
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties"
+        }
+      ]
+    },
+    {
+      "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and more top headlines",
+      "category": "U.S.",
+      "what": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "why": "This matters because it may affect national policy, public life, or how major institutions respond next.",
+      "watch": "Watch for how major institutions, state officials, or federal agencies respond as the story develops.",
+      "source": "https://www.foxnews.com/us/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-more-top-headlines",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-more-top-headlines"
+        },
+        {
+          "name": "Fox Politics",
+          "url": "https://www.foxnews.com/politics/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-guerrilla-warfare"
+        }
+      ]
+    },
+    {
+      "title": "Young woman vanished, then her home was torched – 12 years later an arrest reignites family’s hope for justice",
+      "category": "U.S.",
+      "what": "Kevin Crozier was arraigned in Worcester Superior Court on a murder charge in the disappearance of Sabrina Hatheway, last seen in Massachusetts in 2014.",
+      "why": "This could shape legal precedent, policy enforcement, or how similar disputes are handled next.",
+      "watch": "Watch for upcoming rulings, appeals, or how lower courts and agencies respond next.",
+      "source": "https://www.foxnews.com/us/young-woman-vanished-then-her-home-was-torched-12-years-later-arrest-reignites-familys-hope-justice",
+      "sources": [
+        {
+          "name": "Fox U.S.",
+          "url": "https://www.foxnews.com/us/young-woman-vanished-then-her-home-was-torched-12-years-later-arrest-reignites-familys-hope-justice"
+        }
+      ]
+    },
+    {
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "category": "Tech",
+      "what": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
       "sources": [
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+        }
+      ]
+    },
+    {
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "category": "Tech",
+      "what": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "why": "This could shape how quickly new technology is adopted and how it affects business and daily life.",
+      "watch": "Watch for rollout details, rival announcements, and whether regulators or major platforms respond.",
+      "source": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
         }
       ]
     }
